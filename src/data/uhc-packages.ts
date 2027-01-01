@@ -3,6 +3,10 @@ import { Heart, Baby, Droplets, Stethoscope, Users } from "lucide-react";
 export const uhcPackages = [
   {
     id: 1,
+    service: "Consultations for children aged 0-5",
+    price: "Free",
+    priceNote: "Malaria treatment included",
+    href: "/programs/maternal-child-health",
     icon: Baby,
     title: "Children 0-5 Years",
     subtitle: "Free Consultations",
@@ -19,6 +23,10 @@ export const uhcPackages = [
   },
   {
     id: 2,
+    service: "Pregnancy and delivery",
+    price: "FCFA 6,000",
+    priceNote: "Mother and baby, until 42 days after birth",
+    href: "/programs/maternal-child-health",
     icon: Heart,
     title: "Health Voucher",
     subtitle: "FCFA 6,000 Only",
@@ -35,6 +43,10 @@ export const uhcPackages = [
   },
   {
     id: 3,
+    service: "HIV/AIDS and TB treatment",
+    price: "Free",
+    priceNote: "Consultations, tests and medicines",
+    href: "/programs/free-hiv-tb-services",
     icon: Stethoscope,
     title: "HIV/AIDS & TB",
     subtitle: "Free Treatment",
@@ -51,6 +63,10 @@ export const uhcPackages = [
   },
   {
     id: 4,
+    service: "Dialysis for one year",
+    price: "FCFA 15,000",
+    priceNote: "Unlimited sessions, instead of FCFA 520,000",
+    href: "/programs/hemodialysis-services",
     icon: Droplets,
     title: "Hemodialysis",
     subtitle: "FCFA 15,000/Year",
@@ -67,6 +83,10 @@ export const uhcPackages = [
   },
   {
     id: 5,
+    service: "Preventive care and health education",
+    price: "Free",
+    priceNote: "For the general public",
+    href: "/programs/awareness-behavior-change",
     icon: Users,
     title: "User Fee Removal",
     subtitle: "General Population",

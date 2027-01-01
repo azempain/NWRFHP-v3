@@ -34,50 +34,29 @@ A vibrant, international blue used throughout the application for primary action
 --color-primary-950: #000228
 ```
 
-**Accent Color (Teal):**
-```css
---color-accent-500: #00d1a7  /* Healthcare fresh teal */
-```
+**Accent Color (Teal):** `--color-accent-500: #00d1a7`, for small details only.
 
 ### Typography
 
-- **Font Family:** Inter (sans-serif), JetBrains Mono (monospace)
-- **Headings:** Bold, tight leading (1.1-1.2)
-- **Body:** 16px base, relaxed leading
+- **Headings:** Schibsted Grotesk, applied to `h1`-`h3` in `globals.css`
+- **Body:** Inter, 16px base, relaxed leading
+- Both load through `next/font` in `src/app/layout.tsx`
 
 ### Design Principles
 
-1. **World-Class Standards:** Modern, clean, professional design inspired by SLB and international healthcare organizations
-2. **Animations:** Subtle, purposeful CSS animations & transitions (IntersectionObserver-based)
-3. **Accessibility:** WCAG 2.1 compliant color contrast and keyboard navigation
-4. **Mobile-First:** Responsive design starting from mobile breakpoints
-5. **Performance:** Optimized images, lazy loading, efficient bundle sizes
+1. **Patients first:** lead with services, prices and how to get care
+2. **Real photos, shown clearly:** no colour overlays on photos
+3. **Plain layout:** left-aligned headings, solid colour, rules between rows
+4. **Compact on phones:** put short facts in rows or strips, not one card each
+5. **Accessibility:** WCAG 2.1 contrast, visible focus, 44px touch targets, reduced motion
 
 ### Component Patterns
 
-**Page Heroes:**
-- Full-height or 60vh minimum
-- Background image with gradient overlay
-- Animated background elements (blurred circles)
-- Staggered text animations
-- CTA buttons with hover states
-
-**Cards:**
-- Rounded corners (rounded-2xl to rounded-3xl)
-- Subtle shadows with hover elevation
-- Border on hover for definition
-- Icon badges with gradient backgrounds
-
-**Buttons:**
-- Primary: Gradient blue background with glow shadow on hover
-- Secondary: Outline style with fill on hover
-- All buttons have smooth transitions (0.3s)
-
-**Sections:**
-- Consistent padding (py-16 lg:py-24)
-- Container max-width 1440px
-- Responsive grid layouts (1-2-3-4 columns)
-- Section headers with badge, title, description pattern
+- The homepage sections in `src/components/sections/` are the reference for new work.
+- Avoid pill labels above headings, gradient text, blurred shapes, floating cards and hover lifts. Pages that still use them (through `PageHero`) have not been redesigned yet.
+- **Prices** come from `src/data/uhc-packages.ts`.
+- **Buttons:** `default` is solid blue, `outline` is the secondary action, `white` is for blue backgrounds.
+- **Sections:** `py-12 lg:py-20` inside `.container`.
 
 ### Animation Guidelines
 
@@ -105,8 +84,6 @@ Returns a `ref` to attach to an element and an `isInView` boolean that triggers 
 - `animate-hero-badge`, `animate-hero-image` - Hero-specific animations
 - `stagger-children` + `is-visible` - Staggered child animations
 
-**Counter (src/components/animations/counter.tsx):** animated number counting
-
 **Settings:**
 - Transitions trigger once by default (IntersectionObserver `once: true`)
 - Default rootMargin: `-100px` (triggers slightly before element enters viewport)
@@ -117,7 +94,7 @@ Returns a `ref` to attach to an element and an `isInView` boolean that triggers 
 ```
 src/
 ├── app/                    # Next.js App Router pages
-│   ├── page.tsx           # Homepage with 10+ sections
+│   ├── page.tsx           # Homepage with 6 sections
 │   ├── health/            # UHC page (modernized)
 │   ├── programs/          # Programs list & [slug] pages
 │   ├── sections/          # Sections list & [slug] pages
@@ -127,7 +104,6 @@ src/
 │   ├── gallery/           # Staff Gallery: staff directory, then activities and events
 │   └── socials/           # Social media page
 ├── components/
-│   ├── animations/        # Counter
 │   ├── gallery/           # Staff Gallery components
 │   ├── sections/          # Homepage sections
 │   ├── shared/            # page-hero, logo, scroll-to-top
@@ -146,8 +122,7 @@ src/
 │   ├── uhc-packages.ts    # UHC service packages
 │   ├── milestones.ts      # About page timeline
 │   ├── faqs.ts
-│   ├── articles.ts        # Articles and their content blocks
-│   └── testimonials.ts
+│   └── articles.ts        # Articles and their content blocks
 ├── lib/
 │   └── utils.ts           # Utility functions
 └── app/globals.css        # Global styles, CSS animations & Tailwind theme

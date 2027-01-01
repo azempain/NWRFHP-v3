@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Shield, Heart, CheckCircle, ArrowRight, Phone, Users, Building, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { FAQSection } from "@/components/sections";
 import { PageHero } from "@/components/shared/page-hero";
 import { siteConfig } from "@/config/site";
 import { uhcPackages } from "@/data/uhc-packages";
@@ -345,6 +346,8 @@ export default function HealthPage() {
           </div>
         </div>
       </section>
+
+      <FAQSection />
 
       {/* CTA Section */}
       <section className="py-10 lg:py-14 bg-linear-to-br from-primary-600 via-primary-700 to-primary-900">

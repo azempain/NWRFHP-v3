@@ -34,7 +34,7 @@ export function EventBrowser() {
   return (
     <>
 
-      <section className="py-10 bg-neutral-50 scroll-mt-25" id="activities">
+      <section className="py-10 bg-neutral-50 scroll-mt-20" id="activities">
         <div className="container">
           <div
             ref={filterRef}

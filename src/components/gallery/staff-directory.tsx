@@ -15,7 +15,7 @@ export function StaffDirectory() {
   const [selected, setSelected] = useState<StaffMember | null>(null);
 
   return (
-    <div id="staff" className="scroll-mt-25">
+    <div id="staff" className="scroll-mt-20">
       {staffGroups.map(({ id, icon: Icon, ...group }) => {
         const members = staff.filter((member) => member.group === id);
 

@@ -1,29 +1,21 @@
 import {
   HeroSection,
-  AboutPreviewSection,
-  ServicesSection,
-  ImpactSection,
-  MissionSection,
-  TestimonialsSection,
-  PartnersSection,
+  HowItWorksSection,
   NewsSection,
-  FAQSection,
-  CTASection,
+  NumbersSection,
+  OurWorkSection,
+  VisitUsSection,
 } from "@/components/sections";
 
-export default function Home(): JSX.Element {
+export default function Home() {
   return (
-    <main>
+    <>
       <HeroSection />
-      <AboutPreviewSection />
-      <ServicesSection />
-      <ImpactSection />
-      <MissionSection />
-      <TestimonialsSection />
-      <PartnersSection />
+      <HowItWorksSection />
+      <OurWorkSection />
+      <NumbersSection />
       <NewsSection />
-      <FAQSection />
-      <CTASection />
-    </main>
+      <VisitUsSection />
+    </>
   );
 }

@@ -198,7 +198,7 @@ export default async function ArticleDetailPage({
       </div>
 
       {/* ── Meta strip ── */}
-      <div className="bg-white border-b border-neutral-100 sticky top-16 z-30">
+      <div className="bg-white border-b border-neutral-100 sticky top-16 lg:top-20 z-30">
         <div className="container max-w-3xl">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 py-3">
             <span className="flex items-center gap-1.5 text-sm text-neutral-400">
