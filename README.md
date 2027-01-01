@@ -35,12 +35,12 @@ cd NWRFHP-v3
 pnpm install
 ```
 
-3. **Set up environment variables**
+3. **Set the site address (optional)**
 ```bash
 cp .env.example .env.local
 ```
 
-Phone, WhatsApp and email addresses are in `src/config/site.ts`, not in environment variables.
+The site runs without this file. Phone, WhatsApp and email addresses are in `src/config/site.ts`, not in environment variables.
 
 4. **Run development server**
 ```bash
@@ -76,11 +76,12 @@ NWRFHP-v3/
 │   │   ├── layout/          # Header and footer
 │   │   ├── sections/        # Homepage sections
 │   │   ├── shared/          # Shared across pages
-│   │   ├── social/          # Social activities page
 │   │   └── ui/              # shadcn/ui primitives in use
 │   ├── config/              # Site configuration
-│   ├── data/                # Staff, events, sections, news and other content
-│   └── hooks/
+│   ├── data/                # Staff, prices, programs, articles and other content
+│   └── lib/                 # Utility functions
+├── CHANGELOG.md             # What changed and when
+├── CLAUDE.md                # Development and design guide
 ├── jest.config.js           # Jest configuration
 ├── next.config.js           # Next.js configuration
 └── package.json             # Dependencies
@@ -96,11 +97,21 @@ Design tokens live in `src/app/globals.css`:
 
 Staff are listed once each in `src/data/staff.ts`. The Staff Gallery (`/gallery`) and the social committee on `/socials` both read from that list. Put photos in `public/images/staff`.
 
+## ✏️ Updating Content
+
+| To change | Edit |
+|-----------|------|
+| Phone, email, address, key figures | `src/config/site.ts` |
+| Service prices | `src/data/uhc-packages.ts`, then `faqs.ts`, `sections.ts` and `how-it-works.tsx`, which repeat them in sentences |
+| Programs and sections | `src/data/sections.ts` |
+| Articles | `src/data/articles.ts` |
+| Activity photos and captions | `src/data/gallery.ts` |
+
 ## 🧪 Testing
 
 Run tests with Jest:
 ```bash
-pnpm test
+pnpm test:ci
 ```
 
 ## 🔒 Security
@@ -109,7 +120,7 @@ pnpm test
 
 ## 🚀 Deployment
 
-Vercel publishes `main` to https://www.nwrfundforhealth.org.
+Open a pull request into `main`. Once it is merged, Vercel publishes it to https://www.nwrfundforhealth.org.
 
 ## 📄 License
 

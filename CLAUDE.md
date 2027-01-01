@@ -5,7 +5,7 @@
 North West Regional Fund for Health Promotion (NWRFHP) website - a Next.js 15 application for promoting healthcare services in Cameroon's North West Region.
 
 **Tech Stack:**
-- Next.js 15.5.9 (App Router)
+- Next.js 15.5 (App Router)
 - React 18.3
 - TypeScript (strict mode)
 - Tailwind CSS 4
@@ -98,7 +98,7 @@ src/
 │   ├── sections.ts        # Sections data with programs
 │   ├── uhc-packages.ts    # UHC service packages
 │   ├── milestones.ts      # About page timeline
-│   ├── faqs.ts
+│   ├── faqs.ts            # Common questions on /health
 │   └── articles.ts        # Articles and their content blocks
 ├── lib/
 │   └── utils.ts           # Utility functions
@@ -111,10 +111,10 @@ src/
 - Organization info, contact details
 - Social media links
 - Statistics (430 pharmacies, 850+ health workers, etc.)
-- Navigation and footer links
+- Footer links. The header menu is in `src/components/layout/header.tsx`
 
 **Programs & Sections Data (src/data/sections.ts):**
-- 3 sections (SMSS, SHPS, SUHC) with nested programs
+- 3 sections (PPM, HPPS, UHC1) with nested programs
 - Slug-based routing for sections and individual programs
 - Photos, stats, features, objectives, beneficiaries, activities
 
@@ -168,14 +168,15 @@ export default function NewPage() {
 
 ## Deployment
 
-The site is configured for Vercel deployment:
-- Automatic builds on push
-- next-sitemap for SEO
-- Image optimization enabled
-- ISR for dynamic pages
+- Work on a branch and open a pull request into `main` on `azempain/NWRFHP-v3`. GitHub runs lint, type check, tests, build and a security audit.
+- Merging to `main` publishes to https://www.nwrfundforhealth.org through Vercel in about a minute.
+- All pages are built ahead of time. There is no database, API route or contact form; visitors call, message on WhatsApp or email.
+- `pnpm build` rewrites `public/sitemap.xml` and `public/robots.txt`. Restore them unless the change is intended, since Vercel generates its own.
+- Add notable changes to `CHANGELOG.md`.
 
 ## Notes
 
 - All pages use the vibrant primary blue (#0014DC) consistently
-- Dark mode is supported via CSS variables
+- The site is light only. `globals.css` still has dark variables, but nothing turns them on
+- The hospital is always written "Regional Hospital Bamenda"
 - Use the PageHeader component for consistent page headers
