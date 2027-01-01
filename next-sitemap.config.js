@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://nwrfhp-v3.vercel.app',
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nwrfundforhealth.org',
   generateRobotsTxt: true,
   generateIndexSitemap: false,
   // Optional: Add paths to exclude from sitemap
