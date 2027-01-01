@@ -22,7 +22,6 @@
     "clsx": "^2.1.1",
     "dotenv": "^16.6.1",
     "drizzle-orm": "^0.45.4",
-    "embla-carousel-react": "^8.6.0",
     "lucide-react": "^0.562.0",
     "next": "^15.5.31",
     "next-sitemap": "^4.2.3",

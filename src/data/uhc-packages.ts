@@ -1,15 +1,12 @@
-import { Heart, Baby, Droplets, Stethoscope, Users } from "lucide-react";
 
 export const uhcPackages = [
   {
     id: 1,
-    icon: Baby,
-    title: "Children 0-5 Years",
-    subtitle: "Free Consultations",
+    service: "Consultations for children aged 0-5",
+    price: "Free",
+    priceNote: "Malaria treatment included",
+    href: "/programs/maternal-child-health",
     description: "All children aged 0-5 years receive free medical consultations and treatment for malaria at enrolled government health facilities.",
-    color: "from-pink-500 to-pink-600",
-    bgColor: "bg-pink-50",
-    iconColor: "text-pink-600",
     features: [
       "Free consultation by doctors",
       "Malaria treatment included",
@@ -19,13 +16,11 @@ export const uhcPackages = [
   },
   {
     id: 2,
-    icon: Heart,
-    title: "Health Voucher",
-    subtitle: "FCFA 6,000 Only",
+    service: "Pregnancy and delivery",
+    price: "FCFA 6,000",
+    priceNote: "Mother and baby, until 42 days after birth",
+    href: "/programs/maternal-child-health",
     description: "Pregnant women pay just FCFA 6,000 for complete maternal care from conception to 42 days after delivery, including C-sections.",
-    color: "from-rose-500 to-rose-600",
-    bgColor: "bg-rose-50",
-    iconColor: "text-rose-600",
     features: [
       "4 antenatal visits covered",
       "Safe delivery (including C-section)",
@@ -35,13 +30,11 @@ export const uhcPackages = [
   },
   {
     id: 3,
-    icon: Stethoscope,
-    title: "HIV/AIDS & TB",
-    subtitle: "Free Treatment",
+    service: "HIV/AIDS and TB treatment",
+    price: "Free",
+    priceNote: "Consultations, tests and medicines",
+    href: "/programs/free-hiv-tb-services",
     description: "Persons living with HIV/AIDS, Tuberculosis, and Onchocerciasis receive completely free treatment including consultations and medications.",
-    color: "from-purple-500 to-purple-600",
-    bgColor: "bg-purple-50",
-    iconColor: "text-purple-600",
     features: [
       "Free ARV medications",
       "Free TB treatment",
@@ -51,13 +44,11 @@ export const uhcPackages = [
   },
   {
     id: 4,
-    icon: Droplets,
-    title: "Hemodialysis",
-    subtitle: "FCFA 15,000/Year",
+    service: "Dialysis for one year",
+    price: "FCFA 15,000",
+    priceNote: "Unlimited sessions, instead of FCFA 520,000",
+    href: "/programs/hemodialysis-services",
     description: "Kidney patients access unlimited dialysis sessions for just FCFA 15,000 annually instead of FCFA 520,000 - a 97% cost reduction.",
-    color: "from-cyan-500 to-cyan-600",
-    bgColor: "bg-cyan-50",
-    iconColor: "text-cyan-600",
     features: [
       "Unlimited sessions for one year",
       "97% cost reduction",
@@ -67,13 +58,11 @@ export const uhcPackages = [
   },
   {
     id: 5,
-    icon: Users,
-    title: "User Fee Removal",
-    subtitle: "General Population",
+    service: "Preventive care and health education",
+    price: "Free",
+    priceNote: "For the general public",
+    href: "/programs/awareness-behavior-change",
     description: "The general public can access preventive and promotional health services free of charge at all enrolled government facilities.",
-    color: "from-emerald-500 to-emerald-600",
-    bgColor: "bg-emerald-50",
-    iconColor: "text-emerald-600",
     features: [
       "Free health education",
       "Preventive services",

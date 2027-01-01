@@ -44,7 +44,7 @@ export const articles: Article[] = [
     category: "Infrastructure",
     tags: ["Supply Chain", "Logistics", "Healthcare Access", "Infrastructure"],
     coverImage:
-      "/assets/article_1/WhatsApp%20Image%202026-03-17%20at%2010.24.56.jpeg",
+      "/assets/article_1/truck-arrival.jpg",
     featured: true,
     content: [
       {
@@ -57,7 +57,7 @@ export const articles: Article[] = [
       },
       {
         type: "image",
-        src: "/assets/article_1/WhatsApp%20Image%202026-03-17%20at%2010.25.01.jpeg",
+        src: "/assets/article_1/truck-side.jpg",
         alt: "The new 17-ton trailer truck acquired by NWRFHP",
         caption:
           "The new 17-ton trailer truck — a milestone in pharmaceutical supply chain infrastructure",
@@ -85,7 +85,7 @@ export const articles: Article[] = [
       },
       {
         type: "image",
-        src: "/assets/article_1/WhatsApp%20Image%202026-03-17%20at%2010.25.014.jpeg",
+        src: "/assets/article_1/truck-front.jpg",
         alt: "NWRFHP team with the new trailer truck",
         caption:
           "NWRFHP staff celebrate the arrival of the new 17-ton trailer at our Bamenda headquarters",
@@ -113,7 +113,7 @@ export const articles: Article[] = [
       },
       {
         type: "image",
-        src: "/assets/article_1/WhatsApp%20Image%202026-03-17%20at%2010.25.015.jpeg",
+        src: "/assets/article_1/truck-staff.jpg",
         alt: "Medicine delivery operations across the North West Region",
         caption:
           "Ensuring medicines reach every health facility across the North West Region",
