@@ -8,8 +8,11 @@
 - The hospital is called "Regional Hospital Bamenda" on every page. (#5)
 - The sitemap and page metadata use `www.nwrfundforhealth.org`. (#2)
 - The README no longer offers the code under the MIT License. All rights are reserved. (#7)
+- Program pages and the truck article use plainer text, with the same facts. Program pages no longer end with a row of figures, which repeated the prices or could not be checked.
+- The contact page no longer lists partners. They stay on the homepage and About page.
 
 ### Fixed
+- The truck article gives the current email address instead of an old Yahoo one.
 - The "Page not found" page has its own title, working button styles and a link to services and prices.
 - A security warning in a package used only by the tests is resolved.
 - Program, section and article pages no longer fail at random on the local server.

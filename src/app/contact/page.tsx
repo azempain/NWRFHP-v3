@@ -1,4 +1,3 @@
-import { PartnersSection } from "@/components/sections";
 import { PageHeader } from "@/components/shared/page-header";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
@@ -102,7 +101,6 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
-      <PartnersSection />
     </>
   );
 }

@@ -21,19 +21,19 @@ const sizeClasses = {
     container: "w-8 h-8 lg:w-9 lg:h-9",
     image: 36,
     name: "text-base lg:text-lg",
-    tagline: "text-[9px]",
+    tagline: "text-xs",
   },
   md: {
     container: "w-10 h-10 lg:w-12 lg:h-12",
     image: 48,
     name: "text-lg lg:text-xl",
-    tagline: "text-[10px]",
+    tagline: "text-[0.8125rem]",
   },
   lg: {
     container: "w-12 h-12 lg:w-14 lg:h-14",
     image: 56,
     name: "text-xl lg:text-2xl",
-    tagline: "text-xs",
+    tagline: "text-sm",
   },
 };
 
@@ -50,11 +50,11 @@ export function Logo({
     <>
       <div
         className={cn(
-          "relative rounded-lg overflow-hidden flex items-center justify-center transition-all duration-300",
+          "relative rounded-full overflow-hidden flex items-center justify-center",
           sizes.container,
           variant === "default"
-            ? "bg-primary-50 group-hover:bg-primary-100"
-            : "bg-white group-hover:scale-105"
+            ? "bg-primary-50"
+            : "bg-white"
         )}
       >
         <Image
@@ -81,9 +81,9 @@ export function Logo({
         {showTagline && (
           <span
             className={cn(
-              "font-medium tracking-wider uppercase hidden sm:block",
+              "font-medium leading-tight hidden sm:block",
               sizes.tagline,
-              variant === "default" ? "text-neutral-500" : "text-neutral-400"
+              variant === "default" ? "text-neutral-600" : "text-neutral-400"
             )}
           >
             Health Promotion

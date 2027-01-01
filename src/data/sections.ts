@@ -28,10 +28,6 @@ export interface Program {
   fullDescription: string;
   image: string;
   features: string[];
-  stats: {
-    value: string;
-    label: string;
-  }[];
   objectives: string[];
   beneficiaries: string[];
   activities: string[];
@@ -62,9 +58,9 @@ export const sections: Section[] = [
     shortTitle: "Pharmaceutical Management",
     acronym: "PPM",
     description:
-      "Ensuring consistent supply, storage, and quality control of essential medicines across 430 community pharmacies in the North West Region.",
+      "We buy, store and check essential medicines, and supply 430 community pharmacies in the North West Region.",
     fullDescription:
-      "The Pharmaceutical Product Management (PPM) section is the backbone of NWRFHP's healthcare delivery system. We manage the entire pharmaceutical supply chain from procurement to distribution, ensuring that quality medicines reach every corner of the North West Region. Our comprehensive approach includes centralized procurement, secure storage, inventory control, and rigorous quality assurance protocols aligned with WHO standards.",
+      "The Pharmaceutical Product Management (PPM) section runs the medicine supply chain for the North West Region. It buys medicines centrally, stores them securely, keeps track of stock and checks quality in line with WHO standards before delivery.",
     image: "/images/096A0566.jpg",
     programs: [
       {
@@ -73,9 +69,9 @@ export const sections: Section[] = [
         title: "Essential Medicines Supply",
         shortTitle: "Essential Medicines",
         description:
-          "Ensuring consistent supply of quality essential medicines across 430 community pharmacies serving rural and urban populations.",
+          "Essential medicines for 430 community pharmacies, in towns and in rural areas.",
         fullDescription:
-          "The Essential Medicines Supply Program is the cornerstone of NWRFHP's healthcare delivery system. We ensure that quality, affordable essential medicines are available to all communities in the North West Region through a network of 430 community pharmacies. Our supply chain management system guarantees consistent stock levels, quality assurance, and accessible pricing aligned with WHO standards.",
+          "We supply essential medicines to the North West Region through a network of 430 community pharmacies. The program covers buying, stock control, quality checks and delivery, in line with WHO standards, and keeps prices affordable.",
         image: "/images/offload.jpg",
         features: [
           "95% medicine availability rate",
@@ -83,13 +79,6 @@ export const sections: Section[] = [
           "WHO quality standards",
           "Affordable pricing for all",
           "Regular quality inspections",
-          "Supply chain optimization",
-        ],
-        stats: [
-          { value: "430", label: "Community Pharmacies" },
-          { value: "95%", label: "Availability Rate" },
-          { value: "21", label: "Health Districts" },
-          { value: "2.2M", label: "Population Served" },
         ],
         objectives: [
           "Ensure constant availability of essential medicines in all health facilities",
@@ -121,9 +110,9 @@ export const sections: Section[] = [
         title: "Priority Disease Management",
         shortTitle: "Disease Management",
         description:
-          "Free supply, storage, inventory control, and supervision of pharmacies for HIV, TB, and Neglected Tropical Diseases medications.",
+          "Free medicines for HIV, TB and neglected tropical diseases, with storage, stock control and pharmacy supervision.",
         fullDescription:
-          "Our Priority Disease Management program ensures the complete pharmaceutical support for treating HIV/AIDS, Tuberculosis, and Neglected Tropical Diseases (NTDs). We provide free supply of medications, secure storage facilities, comprehensive inventory control systems, and regular supervision of pharmacies handling these critical medicines. This program is vital to achieving disease elimination goals in the region.",
+          "We supply medicines for HIV/AIDS, tuberculosis and neglected tropical diseases (NTDs) free of charge. We also store them securely, track stock and supervise the pharmacies that handle them.",
         image: "/images/hiv-medicines.jpg",
         features: [
           "Free medication supply",
@@ -132,12 +121,6 @@ export const sections: Section[] = [
           "Regular pharmacy supervision",
           "Cold chain maintenance",
           "Zero stockout policy",
-        ],
-        stats: [
-          { value: "Free", label: "Treatment Cost" },
-          { value: "100%", label: "ARV Availability" },
-          { value: "21", label: "Districts Covered" },
-          { value: "0", label: "Target Stockouts" },
         ],
         objectives: [
           "Ensure uninterrupted supply of HIV, TB, and NTD medications",
@@ -166,12 +149,12 @@ export const sections: Section[] = [
       {
         id: "quality-control",
         slug: "quality-control",
-        title: "Enhancing Quality of Health Control",
+        title: "Quality Control",
         shortTitle: "Quality Control",
         description:
-          "Rigorous quality assurance protocols ensuring all medicines meet international standards before reaching patients.",
+          "Checks on medicines before they reach patients.",
         fullDescription:
-          "The Quality Control program ensures that every medicine distributed through NWRFHP meets stringent international quality standards. Our team conducts regular quality assessments, laboratory testing, and facility inspections to protect patients from substandard or counterfeit medications. This program is essential in maintaining trust in the healthcare system and ensuring patient safety.",
+          "We assess the quality of the medicines NWRFHP distributes through laboratory testing and facility inspections. This protects patients from substandard and counterfeit medicines.",
         image: "/images/096A0583.jpg",
         features: [
           "Laboratory testing protocols",
@@ -180,12 +163,6 @@ export const sections: Section[] = [
           "Batch tracking and traceability",
           "WHO prequalification standards",
           "Regular quality audits",
-        ],
-        stats: [
-          { value: "100%", label: "Medicines Tested" },
-          { value: "WHO", label: "Standards Applied" },
-          { value: "Monthly", label: "Quality Audits" },
-          { value: "0", label: "Tolerance for Substandard" },
         ],
         objectives: [
           "Test all incoming medicines before distribution",
@@ -220,9 +197,9 @@ export const sections: Section[] = [
     shortTitle: "Health Promotion",
     acronym: "HPPS",
     description:
-      "Building healthcare capacity through training programs, decentralized healthcare structures, and community awareness initiatives.",
+      "We train health workers, support community health committees and run health education.",
     fullDescription:
-      "The Health Promotion and Partnership Support (HPPS) section focuses on strengthening the healthcare ecosystem through comprehensive training programs, decentralized service delivery structures, and community-level health awareness campaigns. We believe that sustainable healthcare requires empowered communities and well-trained health workers working together in effective partnerships.",
+      "The Health Promotion and Partnership Support (HPPS) section trains health workers, supports the committees that link communities to health services, and runs health awareness campaigns.",
     image: "/images/front2.jpg",
     programs: [
       {
@@ -231,9 +208,9 @@ export const sections: Section[] = [
         title: "Training and Refresher Courses",
         shortTitle: "Training Programs",
         description:
-          "Comprehensive training and refresher courses for Pharmacy Assistants (PA), Pharmacy Technicians (PT), and healthcare workers.",
+          "Courses for pharmacy assistants, pharmacy technicians and other health workers.",
         fullDescription:
-          "Our Training and Refresher Courses program ensures that all healthcare workers in the region maintain up-to-date knowledge and skills. We provide initial training for new Pharmacy Assistants and Technicians, as well as regular refresher courses to keep existing staff current with best practices, new medications, and evolving healthcare protocols. This continuous education approach is fundamental to maintaining service quality.",
+          "New pharmacy assistants and technicians receive initial training. Staff already in post take refresher courses on good practice, new medicines and changes in health protocols.",
         image: "/images/management1.jpg",
         features: [
           "PA and PT certification programs",
@@ -242,12 +219,6 @@ export const sections: Section[] = [
           "Online learning modules",
           "Competency assessments",
           "Continuing education credits",
-        ],
-        stats: [
-          { value: "850+", label: "Health Workers Trained" },
-          { value: "Annual", label: "Refresher Frequency" },
-          { value: "21", label: "Districts Covered" },
-          { value: "95%", label: "Completion Rate" },
         ],
         objectives: [
           "Train all pharmacy assistants and technicians to certification level",
@@ -279,9 +250,9 @@ export const sections: Section[] = [
         title: "Decentralisation of Healthcare",
         shortTitle: "Decentralisation",
         description:
-          "Establishing dialogue structures and community health committees to bring healthcare decision-making closer to the people.",
+          "Health committees and regular meetings that give communities a say in how their health services are run.",
         fullDescription:
-          "The Decentralisation of Healthcare program establishes effective dialogue structures that connect communities with healthcare services. Through community health committees, district health management teams, and participatory planning processes, we ensure that healthcare services respond to local needs and priorities. This bottom-up approach empowers communities to take ownership of their health outcomes.",
+          "Community health committees, district health management teams and joint planning sessions bring local needs into decisions about health services.",
         image: "/images/ndehuhc.jpg",
         features: [
           "Community health committees",
@@ -290,12 +261,6 @@ export const sections: Section[] = [
           "Local health governance",
           "Community feedback mechanisms",
           "Partnership coordination",
-        ],
-        stats: [
-          { value: "21", label: "Health Districts" },
-          { value: "500+", label: "Health Committees" },
-          { value: "Monthly", label: "Dialogue Meetings" },
-          { value: "90%", label: "Community Coverage" },
         ],
         objectives: [
           "Establish health committees in all communities",
@@ -327,9 +292,9 @@ export const sections: Section[] = [
         title: "Awareness and Behavior Change",
         shortTitle: "Health Awareness",
         description:
-          "Community health education and distribution of health materials to promote healthy behaviors and disease prevention.",
+          "Health education and printed materials that help people prevent disease.",
         fullDescription:
-          "The Awareness and Behavior Change program focuses on transforming health outcomes through education and communication. We develop and distribute health education materials, conduct community awareness campaigns, and promote healthy behaviors that prevent disease and improve wellbeing. From hygiene practices to family planning, our programs address the full spectrum of health promotion needs.",
+          "We produce and distribute health education materials and run awareness campaigns in communities. Topics range from hygiene to family planning.",
         image: "/images/UHC3.jpg",
         features: [
           "Health education materials",
@@ -338,12 +303,6 @@ export const sections: Section[] = [
           "School health initiatives",
           "Door-to-door education",
           "Health promotion events",
-        ],
-        stats: [
-          { value: "500K+", label: "People Reached" },
-          { value: "1000+", label: "Campaigns Annually" },
-          { value: "21", label: "Districts Covered" },
-          { value: "Multiple", label: "Local Languages" },
         ],
         objectives: [
           "Increase health awareness in all communities",
@@ -378,9 +337,9 @@ export const sections: Section[] = [
     shortTitle: "Health Coverage",
     acronym: "UHC1",
     description:
-      "Comprehensive health insurance and subsidized healthcare programs ensuring no one is left behind in accessing quality health services.",
+      "Free and subsidised care, so that cost does not stop people from getting treatment.",
     fullDescription:
-      "Universal Health Coverage Phase 1 (UHC1) is our flagship initiative to ensure that every resident of the North West Region has access to quality healthcare without facing financial hardship. Through innovative health insurance schemes, targeted subsidies, and free care programs, we are building a healthcare system where financial barriers no longer prevent anyone from receiving the care they need.",
+      "Universal Health Coverage Phase 1 (UHC1) helps residents of the North West Region get care without financial hardship. It combines health insurance, subsidised services and free care.",
     image: "/images/UHC4.jpg",
     programs: [
       {
@@ -389,23 +348,15 @@ export const sections: Section[] = [
         title: "Health Insurance Schemes",
         shortTitle: "Health Insurance",
         description:
-          "Free healthcare coverage for children under 5 years at all health facilities across the North West Region.",
+          "Free care for children under 5 at health facilities across the North West Region.",
         fullDescription:
-          "Our Health Insurance Schemes program provides comprehensive healthcare coverage for vulnerable populations, starting with free care for all children under 5 years. This groundbreaking initiative ensures that the youngest and most vulnerable members of our communities receive complete healthcare coverage at any health facility in the region, eliminating financial barriers that previously prevented families from seeking care.",
+          "The program starts with the youngest patients. Children under 5 receive free care at health facilities in the region, so families do not have to delay treatment because of cost.",
         image: "/images/front4.jpg",
         features: [
           "Free care for children under 5",
           "All facilities in the region",
           "No enrollment fees",
-          "Comprehensive coverage",
           "Immediate eligibility",
-          "Family-centered approach",
-        ],
-        stats: [
-          { value: "0-5", label: "Years Coverage" },
-          { value: "Free", label: "Treatment Cost" },
-          { value: "430+", label: "Participating Facilities" },
-          { value: "100%", label: "Service Coverage" },
         ],
         objectives: [
           "Provide free healthcare for all children under 5",
@@ -418,7 +369,7 @@ export const sections: Section[] = [
           "All children aged 0-5 years",
           "Families with young children",
           "Low-income households",
-          "Rural and undeserved communities",
+          "Rural and underserved communities",
           "Health facilities providing pediatric care",
         ],
         activities: [
@@ -437,23 +388,15 @@ export const sections: Section[] = [
         title: "Hemodialysis Services",
         shortTitle: "Hemodialysis",
         description:
-          "Affordable kidney dialysis services at the Regional Hospital Bamenda through subsidized annual subscription packages.",
+          "Dialysis at the Regional Hospital Bamenda for one yearly fee.",
         fullDescription:
-          "The Hemodialysis Services program addresses the critical need for kidney disease treatment in the North West Region. Located at the Regional Hospital Bamenda, patients can access dialysis services for just FCFA 15,000 annually, compared to the normal cost of FCFA 520,000. This 97% cost reduction ensures that kidney patients can access life-saving treatment that would otherwise be unaffordable.",
+          "Patients with kidney disease pay FCFA 15,000 a year for dialysis at the Regional Hospital Bamenda. The normal cost is FCFA 520,000, so they pay 97% less.",
         image: "/images/head-office.jpg",
         features: [
           "FCFA 15,000 annual cost",
           "97% cost reduction",
           "Unlimited sessions",
-          "Professional care",
-          "Modern equipment",
           "Specialist doctors",
-        ],
-        stats: [
-          { value: "15K", label: "FCFA Annual Cost" },
-          { value: "520K", label: "Normal Cost Saved" },
-          { value: "97%", label: "Cost Reduction" },
-          { value: "365", label: "Days Coverage" },
         ],
         objectives: [
           "Make dialysis affordable for all kidney patients",
@@ -484,9 +427,9 @@ export const sections: Section[] = [
         title: "Maternal and Child Health",
         shortTitle: "Maternal Health",
         description:
-          "Comprehensive care for mothers including the Health Voucher program for affordable antenatal care and safe delivery services.",
+          "Antenatal care, delivery and care after birth, paid for with the Health Voucher.",
         fullDescription:
-          "Our Maternal and Child Health program focuses on reducing maternal and child mortality through comprehensive care packages. The Health Voucher system provides pregnant women with affordable access to quality antenatal care, safe delivery, and postnatal services at just FCFA 6,000. This program ensures that every mother has access to skilled care during pregnancy and childbirth.",
+          "With the Health Voucher, a pregnant woman pays FCFA 6,000 for antenatal care, delivery and care after birth. The aim is for every mother to have skilled care during pregnancy and childbirth.",
         image: "/images/delivery.jpg",
         features: [
           "FCFA 6,000 Health Voucher",
@@ -495,12 +438,6 @@ export const sections: Section[] = [
           "Emergency obstetric care",
           "42-day postnatal coverage",
           "C-section coverage",
-        ],
-        stats: [
-          { value: "6K", label: "FCFA Voucher Cost" },
-          { value: "4", label: "ANC Visits Covered" },
-          { value: "42", label: "Days Postnatal Care" },
-          { value: "100%", label: "Delivery Coverage" },
         ],
         objectives: [
           "Reduce maternal mortality rates",
@@ -532,9 +469,9 @@ export const sections: Section[] = [
         title: "Free HIV and TB Services",
         shortTitle: "HIV/TB Services",
         description:
-          "Completely free medication and consultation services for HIV/AIDS and Tuberculosis patients across all health facilities.",
+          "Free consultations, tests and medicines for people with HIV/AIDS or tuberculosis.",
         fullDescription:
-          "Our Free HIV and TB Services program ensures that all patients living with HIV/AIDS or Tuberculosis receive comprehensive care at no cost. This includes free testing, counseling, medications (ARVs for HIV, full TB treatment regimens), regular consultations, and support services. By removing financial barriers, we ensure that patients can access and continue their treatment without interruption.",
+          "People living with HIV/AIDS or tuberculosis receive testing, counselling, medicines and regular consultations at no cost. This includes ARVs for HIV and the full course of TB treatment.",
         image: "/images/096A0599.jpg",
         features: [
           "Free HIV testing and counseling",
@@ -543,12 +480,6 @@ export const sections: Section[] = [
           "Regular consultations",
           "Support services",
           "Prevention programs",
-        ],
-        stats: [
-          { value: "Free", label: "All Services" },
-          { value: "100%", label: "ARV Availability" },
-          { value: "24/7", label: "Support Available" },
-          { value: "All", label: "Facilities Covered" },
         ],
         objectives: [
           "Provide free treatment for all HIV/AIDS patients",

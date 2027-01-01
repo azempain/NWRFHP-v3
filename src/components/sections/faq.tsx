@@ -3,7 +3,7 @@ import { Plus } from "lucide-react";
 
 export function FAQSection() {
   return (
-    <section id="questions" className="scroll-mt-20 bg-white py-12 lg:py-20">
+    <section id="questions" className="scroll-mt-20 bg-white pb-12 lg:pb-20">
       <div className="container grid gap-6 lg:grid-cols-[1fr_2fr] lg:gap-16">
         <h2 className="text-3xl font-bold tracking-tight text-neutral-950 lg:text-4xl">
           Common questions

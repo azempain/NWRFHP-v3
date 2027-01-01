@@ -1,7 +1,6 @@
 import { ContactBand } from "@/components/shared/contact-band";
 import { PageHeader } from "@/components/shared/page-header";
 import { ProgramList } from "@/components/shared/program-list";
-import { StatStrip } from "@/components/shared/stat-strip";
 import { getAllPrograms, getProgramWithSection } from "@/data/sections";
 import { uhcPackages } from "@/data/uhc-packages";
 import { toStaticParams } from "@/lib/static-params";
@@ -113,10 +112,8 @@ export default async function ProgramPage({ params }: ProgramPageProps) {
         </div>
       </section>
 
-      <StatStrip label={`${program.shortTitle} in numbers`} stats={program.stats} />
-
       {related.length > 0 && (
-        <section className="bg-white py-12 lg:py-20">
+        <section className="bg-primary-50/60 py-12 lg:py-20">
           <div className="container">
             <h2 className="mb-8 text-3xl font-bold tracking-tight text-neutral-950">
               More in {section.shortTitle}

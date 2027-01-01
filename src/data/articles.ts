@@ -36,9 +36,9 @@ export const articles: Article[] = [
     slug: "nwrfhp-acquires-17-ton-trailer-truck",
     title: "NWRFHP Acquires a New 17-Ton Trailer Truck",
     subtitle:
-      "A Major Milestone for Pharmaceutical Supply Chain Efficiency and Healthcare Access in Cameroon's North West Region",
+      "Larger loads and fewer trips to health facilities across the North West Region",
     excerpt:
-      "The North West Regional Fund for Health Promotion is proud to announce the purchase of a brand-new 17-ton trailer truck, dramatically expanding logistical capacity and directly addressing longstanding challenges of reaching remote and hard-to-access areas across the region.",
+      "We have bought a new 17-ton trailer truck. It carries more medicines in each trip and will help us supply remote and hard-to-reach areas of the region.",
     publishedAt: "2026-03-17",
     location: "Bamenda, North West Region",
     category: "Infrastructure",
@@ -49,39 +49,35 @@ export const articles: Article[] = [
     content: [
       {
         type: "paragraph",
-        text: "The North West Regional Fund for Health Promotion (NWRFHP), founded in 1987 and a cornerstone partner of Cameroon's Ministry of Public Health, is proud to announce the purchase of a brand-new 17-ton trailer truck. This strategic acquisition represents a significant achievement in our ongoing mission to deliver affordable, quality medicines and sustainable health services across the entire North West Region.",
+        text: "The North West Regional Fund for Health Promotion (NWRFHP), a partner of Cameroon's Ministry of Public Health since 1987, has bought a new 17-ton trailer truck. It will carry affordable, quality medicines across the North West Region.",
       },
       {
         type: "paragraph",
-        text: "For over three decades, NWRFHP has managed one of the most robust pharmaceutical supply chains in Cameroon. We procure, store, and distribute essential commodities — including life-saving drugs, medical consumables, vaccines, and laboratory reagents to health districts, hospitals, integrated health centres, and community pharmacies. The new 17-ton trailer truck dramatically expands our logistical capacity and directly addresses longstanding challenges of reaching remote and hard-to-access areas.",
+        text: "For over three decades, NWRFHP has managed the supply of medicines in the region. We buy, store and distribute medicines, medical consumables, vaccines and laboratory reagents to health districts, hospitals, integrated health centres and community pharmacies. The truck lets us carry more and helps us reach remote areas.",
       },
       {
         type: "image",
         src: "/assets/article_1/truck-side.jpg",
         alt: "The new 17-ton trailer truck acquired by NWRFHP",
         caption:
-          "The new 17-ton trailer truck — a milestone in pharmaceutical supply chain infrastructure",
+          "The new 17-ton trailer truck at the head office in Bamenda",
       },
       {
         type: "section-heading",
-        heading: "Why This Truck Matters: Transforming Supply Chain Operations",
+        heading: "What the truck changes",
       },
       {
         type: "paragraph",
-        text: "Previously, our fleet handled smaller loads with multiple trips, increasing fuel costs, delivery times, and exposure to road risks. The new 17-ton capacity trailer changes everything. It allows us to:",
+        text: "Until now, our vehicles carried smaller loads over several trips, which meant higher fuel costs, longer delivery times and more exposure to road risks. The new truck allows us to:",
       },
       {
         type: "bullets",
         items: [
-          "Transport larger volumes of commodities in a single journey, reducing operational costs by up to 40% on long-haul routes.",
-          "Ensure more frequent and reliable deliveries to all seven divisions of the North West Region, including remote health areas in Boyo, Donga-Mantung, Menchum, and Ngoketunjia.",
-          'Facilitate "easy purchase and supply" directly from our central warehouse in Bamenda to peripheral health facilities, minimising stock-out periods that have historically affected patient care.',
-          "Improve cold-chain compliance for temperature-sensitive products such as vaccines and certain antiretrovirals through better-equipped, climate-controlled transport.",
+          "Carry larger volumes in a single journey, reducing operating costs by up to 40% on long routes.",
+          "Deliver more often and more reliably to all seven divisions of the North West Region, including remote health areas in Boyo, Donga-Mantung, Menchum, and Ngoketunjia.",
+          "Supply health facilities directly from our central warehouse in Bamenda, with shorter periods out of stock.",
+          "Keep temperature-sensitive products, such as vaccines and certain antiretrovirals, in climate-controlled transport.",
         ],
-      },
-      {
-        type: "quote",
-        text: "This is not just a vehicle; it is a mobile bridge connecting our central procurement hub to the furthest corners of the region.",
       },
       {
         type: "image",
@@ -92,60 +88,51 @@ export const articles: Article[] = [
       },
       {
         type: "section-heading",
-        heading: "Direct Impact on Healthcare Delivery",
+        heading: "What it means for patients",
       },
       {
         type: "paragraph",
-        text: "In the North West Region, timely access to medicines is literally a matter of life and death. Health facilities in rural and semi-urban areas often face delays that lead to interrupted treatment for malaria, HIV, tuberculosis, maternal health complications, and childhood illnesses. With the new truck:",
+        text: "Health facilities in rural and semi-urban areas often face delays that interrupt treatment for malaria, HIV, tuberculosis, pregnancy complications and childhood illnesses. With the new truck:",
       },
       {
         type: "bullets",
         items: [
-          "Essential drugs and medical supplies will reach health centres faster and in greater quantities, drastically reducing stock-out rates.",
-          "Vaccination campaigns and emergency responses will benefit from bulk, reliable transport, supporting higher coverage rates in hard-to-reach communities.",
-          "Community pharmacies and district hospitals will enjoy more predictable replenishment schedules, allowing healthcare workers to focus on patient care rather than worrying about shortages.",
-          "Overall patient outcomes will improve — fewer treatment interruptions, better chronic disease management, and stronger primary healthcare systems.",
+          "Medicines and medical supplies will reach health centres faster and in greater quantities.",
+          "Vaccination campaigns and emergency responses will have reliable bulk transport to hard-to-reach communities.",
+          "Community pharmacies and district hospitals will be restocked on a more predictable schedule.",
+          "Fewer patients should have their treatment interrupted.",
         ],
       },
       {
         type: "paragraph",
-        text: "By strengthening the pharmaceutical supply chain, NWRFHP is directly contributing to the Ministry of Public Health's goals of universal health coverage and the Sustainable Development Goals, particularly SDG 3 (Good Health and Well-being).",
+        text: "The truck supports the Ministry of Public Health's goal of universal health coverage, and Sustainable Development Goal 3, good health and well-being.",
       },
       {
         type: "image",
         src: "/assets/article_1/truck-staff.jpg",
-        alt: "Medicine delivery operations across the North West Region",
+        alt: "NWRFHP staff in front of the new truck",
         caption:
-          "Ensuring medicines reach every health facility across the North West Region",
+          "Staff gather in front of the truck at the head office in Bamenda",
       },
       {
         type: "section-heading",
-        heading: "Broader Regional and Economic Benefits",
-      },
-      {
-        type: "paragraph",
-        text: "Beyond healthcare, the acquisition creates ripple effects across the region:",
+        heading: "Benefits for the region",
       },
       {
         type: "bullets",
         items: [
-          "It supports local economic activity by enabling health facilities to serve more patients efficiently, reducing the need for families to travel long distances or purchase medicines at inflated private-market prices.",
-          "It demonstrates prudent financial stewardship, investing in durable infrastructure that will serve the region for the next 10–15 years.",
-          "It reinforces NWRFHP's role as a trusted partner to the Regional Delegation of Public Health, development partners, and communities.",
+          "Families have less need to travel long distances or buy medicines at higher private-market prices.",
+          "The truck is expected to serve the region for the next 10 to 15 years.",
         ],
       },
       {
         type: "paragraph",
-        text: "This purchase was made possible through careful internal resource mobilisation and strategic planning, reflecting our commitment to self-reliance and sustainability even in a challenging operating environment.",
-      },
-      {
-        type: "closing",
-        text: "At NWRFHP, we remain committed to innovation, accountability, and people-centred health services. This milestone is just one step in our journey to make quality healthcare truly accessible to every resident of the North West Region, from Bamenda city to the most distant health post.",
+        text: "NWRFHP paid for the truck from its own resources.",
       },
       {
         type: "about",
         heading: "About NWRFHP",
-        text: "The North West Regional Fund for Health Promotion (NWRFHP-PIG) is a public corporate Dialogue Structure established in 1987. In partnership with the Ministry of Public Health, we manage the regional pharmaceutical supply chain, promote rational drug use, and support sustainable health financing for over 2 million people across the North West Region.\n\nFor more information, partnership opportunities, or to support our work, contact us at nwpsfh2003@yahoo.com or visit our headquarters in Bamenda.",
+        text: "The North West Regional Fund for Health Promotion (NWRFHP-PIG) is a public corporate Dialogue Structure established in 1987. In partnership with the Ministry of Public Health, we manage the regional pharmaceutical supply chain, promote rational drug use, and support sustainable health financing for over 2 million people across the North West Region.\n\nFor more information, partnership opportunities, or to support our work, contact us at nwrfhp@nwrfundforhealth.org or visit our headquarters in Bamenda.",
       },
     ],
   },

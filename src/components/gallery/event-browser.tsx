@@ -19,7 +19,7 @@ export function EventBrowser() {
   const visible = showAll ? events : events.slice(0, initialCount);
 
   return (
-    <section id="activities" className="scroll-mt-16 bg-white py-12 lg:scroll-mt-20 lg:py-20">
+    <section id="activities" className="scroll-mt-16 bg-white pb-12 lg:scroll-mt-20 lg:pb-20">
       <div className="container">
         <h2 className="text-3xl font-bold tracking-tight text-neutral-950 lg:text-4xl">
           Activities and events
