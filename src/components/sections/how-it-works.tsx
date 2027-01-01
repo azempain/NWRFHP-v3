@@ -5,7 +5,7 @@ const steps = [
   {
     title: "Visit a health facility",
     description:
-      "Go to any enrolled government health facility. For dialysis, go to the Bamenda Reference Hospital.",
+      "Go to any enrolled government health facility. For dialysis, go to the Regional Hospital Bamenda.",
   },
   {
     title: "Register for the service",

@@ -39,8 +39,8 @@ export const siteConfig = {
     city: "Bamenda",
     region: "North West Region",
     country: "Cameroon",
-    fullAddress: "Bamenda Regional Hospital, North West Region, Cameroon",
-    shortAddress: "Regional Hospital, Bamenda, NWR, CM",
+    fullAddress: "Regional Hospital Bamenda, North West Region, Cameroon",
+    shortAddress: "Regional Hospital Bamenda, NWR, CM",
     coordinates: {
       lat: 5.9547297,
       lng: 10.1439435,

@@ -11,7 +11,7 @@ export const faqs = [
   },
   {
     question: "What is covered under the dialysis program?",
-    answer: "For an annual fee of FCFA 15,000, registered patients can access unlimited hemodialysis sessions at the Bamenda Reference Hospital. This is a significant saving from the normal cost of FCFA 520,000. Registration is done at the hospital's hemodialysis center.",
+    answer: "For an annual fee of FCFA 15,000, registered patients can access unlimited hemodialysis sessions at the Regional Hospital Bamenda. This is a significant saving from the normal cost of FCFA 520,000. Registration is done at the hospital's hemodialysis center.",
   },
   {
     question: "Are HIV/AIDS and TB treatments really free?",

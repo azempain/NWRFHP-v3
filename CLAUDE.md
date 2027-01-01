@@ -110,7 +110,7 @@ src/
 **Site Config (src/config/site.ts):**
 - Organization info, contact details
 - Social media links
-- Statistics (217 pharmacies, 850+ health workers, etc.)
+- Statistics (430 pharmacies, 850+ health workers, etc.)
 - Navigation and footer links
 
 **Programs & Sections Data (src/data/sections.ts):**
