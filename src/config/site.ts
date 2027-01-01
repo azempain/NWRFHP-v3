@@ -40,7 +40,6 @@ export const siteConfig = {
     region: "North West Region",
     country: "Cameroon",
     fullAddress: "Regional Hospital Bamenda, North West Region, Cameroon",
-    shortAddress: "Regional Hospital Bamenda, NWR, CM",
     coordinates: {
       lat: 5.9547297,
       lng: 10.1439435,
@@ -69,9 +68,9 @@ export const siteConfig = {
   // Footer Links - Updated with Sections structure
   footerLinks: {
     sections: [
-      { label: "PPM - Pharmaceutical Management", href: "/sections/pharmaceutical-product-management" },
-      { label: "HPPS - Health Promotion", href: "/sections/health-promotion-partnership-support" },
-      { label: "UHC1 - Health Coverage", href: "/sections/universal-health-coverage" },
+      { label: "Pharmaceutical Management", href: "/sections/pharmaceutical-product-management" },
+      { label: "Health Promotion", href: "/sections/health-promotion-partnership-support" },
+      { label: "Health Coverage", href: "/sections/universal-health-coverage" },
       { label: "All Sections", href: "/sections" },
     ],
     programs: [
@@ -84,7 +83,7 @@ export const siteConfig = {
     organization: [
       { label: "Articles", href: "/articles" },
       { label: "Staff Gallery", href: "/gallery" },
-      { label: "UHC Services", href: "/health" },
+      { label: "Services & Prices", href: "/health" },
       { label: "About Us", href: "/about" },
     ],
   },

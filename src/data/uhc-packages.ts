@@ -20,7 +20,7 @@ export const uhcPackages = [
     price: "FCFA 6,000",
     priceNote: "Mother and baby, until 42 days after birth",
     href: "/programs/maternal-child-health",
-    description: "Pregnant women pay just FCFA 6,000 for complete maternal care from conception to 42 days after delivery, including C-sections.",
+    description: "Pregnant women pay FCFA 6,000 for care from conception to 42 days after delivery, including C-sections.",
     features: [
       "4 antenatal visits covered",
       "Safe delivery (including C-section)",
@@ -34,7 +34,7 @@ export const uhcPackages = [
     price: "Free",
     priceNote: "Consultations, tests and medicines",
     href: "/programs/free-hiv-tb-services",
-    description: "Persons living with HIV/AIDS, Tuberculosis, and Onchocerciasis receive completely free treatment including consultations and medications.",
+    description: "People living with HIV/AIDS, tuberculosis or onchocerciasis receive free treatment, including consultations and medicines.",
     features: [
       "Free ARV medications",
       "Free TB treatment",
@@ -48,12 +48,11 @@ export const uhcPackages = [
     price: "FCFA 15,000",
     priceNote: "Unlimited sessions, instead of FCFA 520,000",
     href: "/programs/hemodialysis-services",
-    description: "Kidney patients access unlimited dialysis sessions for just FCFA 15,000 annually instead of FCFA 520,000 - a 97% cost reduction.",
+    description: "Kidney patients pay FCFA 15,000 a year for unlimited dialysis sessions, instead of FCFA 520,000.",
     features: [
       "Unlimited sessions for one year",
       "97% cost reduction",
-      "Professional medical care",
-      "Modern equipment",
+      "At the Regional Hospital Bamenda",
     ],
   },
   {
@@ -62,7 +61,7 @@ export const uhcPackages = [
     price: "Free",
     priceNote: "For the general public",
     href: "/programs/awareness-behavior-change",
-    description: "The general public can access preventive and promotional health services free of charge at all enrolled government facilities.",
+    description: "Anyone can use preventive care and health education free of charge at enrolled government facilities.",
     features: [
       "Free health education",
       "Preventive services",

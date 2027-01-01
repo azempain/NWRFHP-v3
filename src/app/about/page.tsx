@@ -43,8 +43,8 @@ export default function AboutPage() {
         title="About NWRFHP"
         description="The North West Regional Fund for Health Promotion is a Public Interest Group. It brings together the state, technical and financial partners, and the communities of Cameroon's North West Region."
         image={{
-          src: "/images/head-office.jpg",
-          alt: "NWRFHP head office in Bamenda with delivery vehicles parked outside",
+          src: "/assets/article_1/truck-staff.jpg",
+          alt: "NWRFHP staff in front of the 17-ton truck at the head office in Bamenda",
         }}
       />
       <StatStrip label="NWRFHP in numbers" stats={stats} />

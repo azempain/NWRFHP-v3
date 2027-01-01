@@ -52,12 +52,12 @@ export function HeroSection() {
         <div className="-mx-4 bg-primary-500 px-4 py-8 text-white sm:-mx-6 sm:px-6 lg:mx-0 lg:flex lg:flex-col lg:py-16 lg:pl-16 lg:pr-0">
           <h2 className="text-2xl font-bold lg:text-3xl">What you pay</h2>
           <p className="mt-1 text-primary-100">At enrolled government health facilities</p>
-          <ul className="mt-5 border-t border-white/40 lg:mt-8">
+          <ul className="mt-5 border-t border-white/40 lg:mt-8 lg:flex lg:flex-1 lg:flex-col">
             {prices.map((item) => (
-              <li key={item.id} className="border-b border-white/25">
+              <li key={item.id} className="border-b border-white/25 lg:flex-1">
                 <Link
                   href={item.href}
-                  className="group grid grid-cols-[1fr_auto] items-center gap-4 py-4 focus-visible:outline-white lg:py-5"
+                  className="group grid grid-cols-[1fr_auto] items-center gap-4 py-4 focus-visible:outline-white lg:h-full"
                 >
                   <span>
                     <span className="block text-base font-semibold group-hover:underline lg:text-lg">

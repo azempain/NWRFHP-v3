@@ -4,7 +4,11 @@ import Link from "next/link";
 
 export function ProgramList({ programs }: { programs: Program[] }) {
   return (
-    <ul className="grid grid-cols-1 gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
+    <ul
+      className={`grid grid-cols-1 gap-y-8 md:grid-cols-2 md:gap-x-10 ${
+        programs.length === 4 ? "lg:grid-cols-4 lg:gap-x-8" : "lg:grid-cols-3"
+      }`}
+    >
       {programs.map((program) => (
         <li
           key={program.id}

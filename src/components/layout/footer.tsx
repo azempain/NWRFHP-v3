@@ -23,12 +23,13 @@ export function Footer() {
       <div className="container grid gap-10 py-12 lg:grid-cols-[1.4fr_3fr] lg:gap-16 lg:py-16">
         <div>
           <Logo variant="light" showTagline={false} />
-          <address className="mt-6 not-italic">
-            <p className="text-primary-100">{siteConfig.location.shortAddress}</p>
+          <address className="mt-5 flex flex-col items-start not-italic">
+            <p className="max-w-[26ch] py-1.5 text-[0.9375rem] text-primary-100">
+              {siteConfig.location.fullAddress}
+            </p>
             <a href={`tel:${siteConfig.contact.phone.primaryRaw}`} className={linkClass}>
               {siteConfig.contact.phone.primary}
             </a>
-            <br />
             <a href={`mailto:${siteConfig.contact.email.primary}`} className={linkClass}>
               {siteConfig.contact.email.primary}
             </a>
