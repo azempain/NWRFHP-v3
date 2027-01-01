@@ -4,3 +4,10 @@ allowBuilds:
   esbuild: false
   sharp: false
   unrs-resolver: false
+overrides:
+  baseline-browser-mapping: ^2.11.0
+  browserslist: ^4.28.7
+  "semver@6": ^6.3.2
+  postcss: ^8.5.23
+  sharp: ^0.35.6
+  "svix>uuid": ^11.1.1
