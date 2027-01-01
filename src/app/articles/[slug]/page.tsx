@@ -5,6 +5,7 @@ import {
   getLatestArticles,
   type ContentBlock,
 } from "@/data/articles";
+import { toStaticParams } from "@/lib/static-params";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -15,7 +16,7 @@ interface ArticlePageProps {
 }
 
 export function generateStaticParams() {
-  return articles.map(({ slug }) => ({ slug }));
+  return toStaticParams(articles);
 }
 
 export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {
