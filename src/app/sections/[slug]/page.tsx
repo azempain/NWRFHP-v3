@@ -2,6 +2,7 @@ import { ContactBand } from "@/components/shared/contact-band";
 import { PageHeader } from "@/components/shared/page-header";
 import { ProgramList } from "@/components/shared/program-list";
 import { getSection, sections } from "@/data/sections";
+import { toStaticParams } from "@/lib/static-params";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -11,7 +12,7 @@ interface SectionPageProps {
 }
 
 export function generateStaticParams() {
-  return sections.map(({ slug }) => ({ slug }));
+  return toStaticParams(sections);
 }
 
 export async function generateMetadata({ params }: SectionPageProps): Promise<Metadata> {

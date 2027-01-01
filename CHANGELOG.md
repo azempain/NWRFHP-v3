@@ -10,6 +10,9 @@
 - The README no longer offers the code under the MIT License. All rights are reserved. (#7)
 
 ### Fixed
+- Program, section and article pages no longer fail at random on the local server.
+- `pnpm build` no longer breaks a running `pnpm dev`. The local server now keeps its files in `.next-dev`.
+- `pnpm dev` no longer downloads `kill-port` when it starts.
 - Photos are resized, taking `public` from about 100 MB to 18 MB. (#4)
 - Activity captions describe what each photo shows. (#4)
 - Next.js and other packages are updated for security patches. (#1, #2, #3)

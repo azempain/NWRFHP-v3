@@ -4,6 +4,7 @@ import { ProgramList } from "@/components/shared/program-list";
 import { StatStrip } from "@/components/shared/stat-strip";
 import { getAllPrograms, getProgramWithSection } from "@/data/sections";
 import { uhcPackages } from "@/data/uhc-packages";
+import { toStaticParams } from "@/lib/static-params";
 import { Check } from "lucide-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -13,7 +14,7 @@ interface ProgramPageProps {
 }
 
 export function generateStaticParams() {
-  return getAllPrograms().map(({ slug }) => ({ slug }));
+  return toStaticParams(getAllPrograms());
 }
 
 export async function generateMetadata({ params }: ProgramPageProps): Promise<Metadata> {

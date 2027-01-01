@@ -1,3 +1,5 @@
+const { PHASE_DEVELOPMENT_SERVER } = require('next/constants');
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
@@ -52,4 +54,8 @@ const nextConfig = {
     },
 }
 
-module.exports = nextConfig
+// `next build` empties its output folder, which breaks a running dev server that shares it
+module.exports = (phase) => ({
+    ...nextConfig,
+    distDir: phase === PHASE_DEVELOPMENT_SERVER ? '.next-dev' : '.next',
+})
