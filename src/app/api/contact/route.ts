@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { db } from '@/db/drizzle/client'
 import { contactSubmissions } from '@/db/drizzle/schema'
+import { escapeHtml } from '@/lib/utils'
 import { Resend } from 'resend'
 
 const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null
@@ -10,9 +11,13 @@ export async function POST(request: NextRequest) {
     const body = await request.json()
     const { name, email, phone, subject, message } = body
 
-    if (!name || !email || !subject || !message) {
+    const hasInvalidType = [name, email, phone, subject, message].some(
+      (value) => value != null && typeof value !== 'string'
+    )
+
+    if (hasInvalidType || !name || !email || !subject || !message) {
       return NextResponse.json(
-        { error: 'Missing required fields' },
+        { error: 'Missing or invalid fields' },
         { status: 400 }
       )
     }
@@ -42,12 +47,12 @@ export async function POST(request: NextRequest) {
           subject: `New Contact Form Submission: ${subject}`,
           html: `
             <h2>New Contact Form Submission</h2>
-            <p><strong>Name:</strong> ${name}</p>
-            <p><strong>Email:</strong> ${email}</p>
-            ${phone ? `<p><strong>Phone:</strong> ${phone}</p>` : ''}
-            <p><strong>Subject:</strong> ${subject}</p>
+            <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+            <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+            ${phone ? `<p><strong>Phone:</strong> ${escapeHtml(phone)}</p>` : ''}
+            <p><strong>Subject:</strong> ${escapeHtml(subject)}</p>
             <p><strong>Message:</strong></p>
-            <p>${message}</p>
+            <p>${escapeHtml(message)}</p>
             <hr>
             <p><small>Received at: ${new Date().toLocaleString()}</small></p>
           `,

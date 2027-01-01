@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'NWRFHP - Quality Healthcare for North West Region',
   description: 'Promoting sustainable access to essential medicines and quality health services across the North West Region of Cameroon.',
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nwrfundforhealth.org'),
 }
 
 interface RootLayoutProps {

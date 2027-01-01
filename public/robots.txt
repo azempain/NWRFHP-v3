@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://nwrfhp-v3.vercel.app
+Host: https://www.nwrfundforhealth.org
 
 # Sitemaps
-Sitemap: https://nwrfhp-v3.vercel.app/sitemap.xml
+Sitemap: https://www.nwrfundforhealth.org/sitemap.xml
