@@ -7,6 +7,7 @@
 - The Staff Gallery replaces the team pages, with each person listed once. Old `/team` links go to `/gallery`. (#1)
 - The hospital is called "Regional Hospital Bamenda" on every page. (#5)
 - The sitemap and page metadata use `www.nwrfundforhealth.org`. (#2)
+- The README no longer offers the code under the MIT License. All rights are reserved. (#7)
 
 ### Fixed
 - Photos are resized, taking `public` from about 100 MB to 18 MB. (#4)

@@ -5,7 +5,6 @@ Official website for the **North West Regional Fund for Health Promotion (NWRFHP
 [![CI/CD Pipeline](https://github.com/azempain/NWRFHP-v3/actions/workflows/ci.yml/badge.svg)](https://github.com/azempain/NWRFHP-v3/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-15.5-black)](https://nextjs.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ## 🚀 Features
 
@@ -124,7 +123,9 @@ Open a pull request into `main`. Once it is merged, Vercel publishes it to https
 
 ## 📄 License
 
-MIT License
+Copyright North West Regional Fund for Health Promotion. All rights reserved.
+
+The code, text and photos may not be copied, changed or reused without written permission.
 
 ## 👥 Contact
 

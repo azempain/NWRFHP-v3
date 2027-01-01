@@ -2,6 +2,7 @@
   "name": "nwrfhp",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "npx kill-port 3000 && next dev",
     "build": "next build",
