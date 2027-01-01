@@ -10,6 +10,8 @@
 - The README no longer offers the code under the MIT License. All rights are reserved. (#7)
 
 ### Fixed
+- The "Page not found" page has its own title, working button styles and a link to services and prices.
+- A security warning in a package used only by the tests is resolved.
 - Program, section and article pages no longer fail at random on the local server.
 - `pnpm build` no longer breaks a running `pnpm dev`. The local server now keeps its files in `.next-dev`.
 - `pnpm dev` no longer downloads `kill-port` when it starts.
