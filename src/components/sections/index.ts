@@ -1,7 +1,5 @@
 export { HeroSection } from "./hero";
-export { StatsSection } from "./stats";
 export { MissionSection } from "./mission";
-export { ProgramsSection } from "./programs";
 export { CTASection } from "./cta";
 export { AboutPreviewSection } from "./about-preview";
 export { ServicesSection } from "./services";

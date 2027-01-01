@@ -2,41 +2,39 @@
 
 Official website for the **North West Regional Fund for Health Promotion (NWRFHP)** - A public health organization serving communities in Cameroon.
 
-[![CI/CD Pipeline](https://github.com/Azemchap/NWRFHP-v2/actions/workflows/ci.yml/badge.svg)](https://github.com/Azemchap/NWRFHP-v2/actions/workflows/ci.yml)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.1.6-blue)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-13.4.12-black)](https://nextjs.org/)
+[![CI/CD Pipeline](https://github.com/azempain/NWRFHP-v3/actions/workflows/ci.yml/badge.svg)](https://github.com/azempain/NWRFHP-v3/actions/workflows/ci.yml)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-15.5-black)](https://nextjs.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ## 🚀 Features
 
 - ✅ **Full TypeScript** - Complete type safety across the application
-- ✅ **Design System** - Centralized Tailwind CSS design tokens
-- ✅ **Database Integration** - Drizzle ORM with MongoDB
-- ✅ **Form Validation** - React Hook Form with comprehensive validation
+- ✅ **Design System** - Tailwind CSS 4 theme tokens in `src/app/globals.css`
+- ✅ **Database Integration** - Drizzle ORM with PostgreSQL (Neon)
 - ✅ **Unit Tests** - Jest & React Testing Library
 - ✅ **SEO Optimized** - Auto-generated sitemap and robots.txt
 - ✅ **Security Headers** - XSS, clickjacking, and MIME-sniffing protection
-- ✅ **Error Handling** - Custom error boundaries
 - ✅ **Responsive Design** - Mobile-first approach
 - ✅ **CI/CD Pipeline** - GitHub Actions for automated testing and deployment
 
 ## 📋 Prerequisites
 
-- **Node.js** >= 18.0.0
-- **npm** >= 9.0.0
-- **MongoDB** >= 5.0 (local or cloud instance)
+- **Node.js** >= 22
+- **pnpm** >= 10
+- **PostgreSQL** database, for example on Neon
 
 ## 🛠️ Installation
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Azemchap/NWRFHP-v2.git
-cd NWRFHP-v2
+git clone https://github.com/azempain/NWRFHP-v3.git
+cd NWRFHP-v3
 ```
 
 2. **Install dependencies**
 ```bash
-npm install
+pnpm install
 ```
 
 3. **Set up environment variables**
@@ -47,8 +45,7 @@ cp .env.example .env.local
 Edit `.env.local` with your configuration:
 ```env
 # Database
-DATABASE_URL="mongodb://localhost:27017/nwrfhp"
-DATABASE_NAME="nwrfhp"
+DATABASE_URL="postgresql://user:password@host/nwrfhp?sslmode=require"
 
 # Email (Resend)
 RESEND_API_KEY="re_your_api_key_here"
@@ -60,14 +57,9 @@ NEXT_PUBLIC_EMAIL="info@nwrfhp.org"
 NEXT_PUBLIC_SITE_URL="http://localhost:3000"
 ```
 
-4. **Seed the database** (optional)
+4. **Run development server**
 ```bash
-npm run db:seed
-```
-
-5. **Run development server**
-```bash
-npm run dev
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
@@ -76,58 +68,60 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 | Script | Description |
 |--------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm start` | Start production server |
-| `npm run lint` | Run ESLint |
-| `npm test` | Run tests in watch mode |
-| `npm run test:ci` | Run tests in CI mode |
-| `npm run db:seed` | Seed database with team data |
-| `npm run db:studio` | Open Drizzle Studio |
+| `pnpm dev` | Start development server |
+| `pnpm build` | Build for production |
+| `pnpm start` | Start production server |
+| `pnpm lint` | Run ESLint |
+| `pnpm test` | Run tests in watch mode |
+| `pnpm test:ci` | Run tests in CI mode |
+| `pnpm db:studio` | Open Drizzle Studio |
 
 ## 🏗️ Project Structure
 
 ```
-NWRFHP-v2/
+NWRFHP-v3/
 ├── .github/
 │   └── workflows/           # GitHub Actions CI/CD
 ├── public/
 │   ├── images/              # Static images
 │   └── robots.txt           # SEO robots file
 ├── src/
-│   ├── app/                 # Next.js 13 App Router
-│   │   ├── api/             # API routes
-│   │   ├── layout.tsx       # Root layout
-│   │   ├── page.tsx         # Home page
-│   │   └── ...
-│   ├── components/          # React components
-│   ├── config/              # Configuration files
-│   ├── data/                # JSON data
-│   └── db/                  # Database layer
-├── jest.config.ts           # Jest configuration
+│   ├── app/                 # Next.js App Router pages and API routes
+│   ├── components/
+│   │   ├── gallery/         # Staff Gallery page
+│   │   ├── layout/          # Header and footer
+│   │   ├── sections/        # Homepage sections
+│   │   ├── shared/          # Shared across pages
+│   │   ├── social/          # Social activities page
+│   │   └── ui/              # shadcn/ui primitives in use
+│   ├── config/              # Site configuration
+│   ├── data/                # Staff, events, sections, news and other content
+│   ├── db/                  # Drizzle client and schema
+│   └── hooks/
+├── jest.config.js           # Jest configuration
 ├── next.config.js           # Next.js configuration
-├── tailwind.config.js       # Tailwind CSS configuration
 └── package.json             # Dependencies
 ```
 
 ## 🎨 Design System
 
-Centralized design tokens in `tailwind.config.js`:
-- Primary color: `#2858dc`
-- Secondary color: `#059669`
+Design tokens live in `src/app/globals.css`:
+- Primary color: `#0014DC`
+- Accent color: `#00d1a7`
+
+## 👤 Staff Gallery
+
+Staff are listed once each in `src/data/staff.ts`. The Staff Gallery (`/gallery`) and the social committee on `/socials` both read from that list. Put photos in `public/images/staff`.
 
 ## 🗄️ Database
 
-MongoDB with Drizzle ORM. Seed database:
-```bash
-npm run db:seed
-```
+PostgreSQL (Neon) with Drizzle ORM. The schema is in `src/db/drizzle/schema.ts`.
 
 ## 🧪 Testing
 
 Run tests with Jest:
 ```bash
-npm test
+pnpm test
 ```
 
 ## 🔒 Security
@@ -138,7 +132,7 @@ npm test
 
 ## 📧 Contact Form
 
-Validated contact form with API endpoint at `/api/contact`.
+`/api/contact` validates and stores contact submissions. No page currently shows a form that uses it.
 
 ## 🚀 Deployment
 

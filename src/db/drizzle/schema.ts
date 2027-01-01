@@ -1,25 +1,6 @@
 import { pgTable, uuid, varchar, text, timestamp, boolean, integer } from 'drizzle-orm/pg-core';
 
 /**
- * Team Members Table
- * Stores information about NWRFHP team members and staff
- */
-export const teamMembers = pgTable('team_members', {
-  id: uuid('id').defaultRandom().primaryKey(),
-  name: varchar('name', { length: 255 }).notNull(),
-  role: varchar('role', { length: 255 }).notNull(),
-  image: varchar('image', { length: 500 }).notNull(),
-  email: varchar('email', { length: 255 }),
-  phone: varchar('phone', { length: 50 }),
-  bio: text('bio'),
-  slug: varchar('slug', { length: 255 }).notNull().unique(),
-  order: integer('order'),
-  isActive: boolean('is_active').default(true).notNull(),
-  createdAt: timestamp('created_at').defaultNow().notNull(),
-  updatedAt: timestamp('updated_at').defaultNow().notNull(),
-});
-
-/**
  * Contact Submissions Table
  * Stores contact form submissions from website visitors
  */
@@ -86,9 +67,6 @@ export const blogPosts = pgTable('blog_posts', {
 });
 
 // Type exports for TypeScript
-export type TeamMember = typeof teamMembers.$inferSelect;
-export type NewTeamMember = typeof teamMembers.$inferInsert;
-
 export type ContactSubmission = typeof contactSubmissions.$inferSelect;
 export type NewContactSubmission = typeof contactSubmissions.$inferInsert;
 

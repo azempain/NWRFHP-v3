@@ -40,9 +40,9 @@ export const db = new Proxy({} as NeonHttpDatabase<typeof schema>, {
  * Example usage:
  * ```typescript
  * import { db } from '@/db/drizzle/client';
- * import { teamMembers } from '@/db/drizzle/schema';
+ * import { contactSubmissions } from '@/db/drizzle/schema';
  *
- * const members = await db.select().from(teamMembers);
+ * const submissions = await db.select().from(contactSubmissions);
  * ```
  */
 export default db;

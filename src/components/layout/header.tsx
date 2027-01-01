@@ -16,7 +16,6 @@ import {
   MessageCircle,
   Newspaper,
   Phone,
-  Users,
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -173,13 +172,6 @@ export function Header() {
 
             {/* Other Links */}
             <Link
-              href="/team"
-              className="relative px-4 py-2 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-neutral-50 rounded-lg transition-colors group"
-            >
-              Our Team
-              <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 transition-all duration-300 rounded-full" />
-            </Link>
-            <Link
               href="/contact"
               className="relative px-4 py-2 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-neutral-50 rounded-lg transition-colors group"
             >
@@ -197,7 +189,7 @@ export function Header() {
               href="/gallery"
               className="relative px-4 py-2 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-neutral-50 rounded-lg transition-colors group"
             >
-              Activities & Events
+              Staff Gallery
               <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 transition-all duration-300 rounded-full" />
             </Link>
           </nav>
@@ -342,10 +334,9 @@ export function Header() {
 
                       {/* Other Nav Links */}
                       {[
-                        { href: "/team", label: "Our Team", icon: Users },
                         { href: "/contact", label: "Contact", icon: Phone },
                         { href: "/articles", label: "Articles", icon: Newspaper },
-                        { href: "/gallery", label: "Activities & Events", icon: Camera },
+                        { href: "/gallery", label: "Staff Gallery", icon: Camera },
                       ].map((link, index) => (
                         <div key={link.href} className={`transition-animate ${isOpen ? "animate-slide-left" : "opacity-0"}`} style={{ transitionDelay: `${(sections.length + index + 2) * 80}ms` }}>
                           <Link

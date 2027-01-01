@@ -1,45 +1,7 @@
-import { Heart, Camera, Users, Phone, Info, Layers, Newspaper, type LucideIcon } from 'lucide-react';
-
 /**
  * Central Site Configuration
  * Update contact info here and it will reflect throughout the entire website
  */
-
-// ============================================
-// NAVIGATION TYPES
-// ============================================
-
-export interface NavigationLink {
-  href: string;
-  label: string;
-  icon: LucideIcon;
-}
-
-export interface NavigationGroup {
-  title: string;
-  links: Omit<NavigationLink, 'icon'>[];
-}
-
-// ============================================
-// NAVIGATION CONFIG
-// ============================================
-
-/**
- * Main navigation links used in header, mobile menu, and footer
- * Order matters - links appear in this order throughout the site
- */
-export const navigationLinks: NavigationLink[] = [
-  { href: '/about', label: 'About Us', icon: Info },
-  { href: '/sections', label: 'Our Sections', icon: Layers },
-  { href: '/team', label: 'Our Team', icon: Users },
-  { href: '/contact', label: 'Get in Touch', icon: Phone },
-  { href: '/articles', label: 'Articles', icon: Newspaper },
-  { href: '/gallery', label: 'Activities & Events', icon: Camera },
-];
-
-// ============================================
-// SITE CONFIG
-// ============================================
 
 export const siteConfig = {
   // Organization Info
@@ -122,16 +84,9 @@ export const siteConfig = {
     ],
     organization: [
       { label: "Articles", href: "/articles" },
-      { label: "Activities & Events", href: "/gallery" },
-      { label: "Our Team", href: "/team" },
+      { label: "Staff Gallery", href: "/gallery" },
       { label: "UHC Services", href: "/health" },
       { label: "About Us", href: "/about" },
-    ],
-    quickLinks: [
-      { label: "Contact Us", href: "/contact" },
-      { label: "Health Voucher", href: "/health" },
-      { label: "HIV/TB Services", href: "/programs/free-hiv-tb-services" },
-      { label: "Quality Control", href: "/programs/quality-control" },
     ],
   },
 } as const;
