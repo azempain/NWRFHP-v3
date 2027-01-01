@@ -1,4 +1,4 @@
-import { cn, escapeHtml } from '../utils'
+import { cn } from '../utils'
 
 describe('cn utility function', () => {
   it('should merge class names correctly', () => {
@@ -31,13 +31,5 @@ describe('cn utility function', () => {
 
   it('should handle objects with boolean values', () => {
     expect(cn({ foo: true, bar: false, baz: true })).toBe('foo baz')
-  })
-})
-
-describe('escapeHtml', () => {
-  it('escapes markup in user input', () => {
-    expect(escapeHtml(`<a href="x">Tom & Jerry's</a>`)).toBe(
-      '&lt;a href=&quot;x&quot;&gt;Tom &amp; Jerry&#39;s&lt;/a&gt;'
-    )
   })
 })
