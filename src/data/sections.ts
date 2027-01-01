@@ -27,11 +27,6 @@ export interface Program {
   description: string;
   fullDescription: string;
   image: string;
-  heroImage: string;
-  icon: LucideIcon;
-  color: string;
-  bgColor: string;
-  iconColor: string;
   features: string[];
   stats: {
     value: string;
@@ -51,14 +46,7 @@ export interface Section {
   acronym: string;
   description: string;
   fullDescription: string;
-  icon: LucideIcon;
-  color: string;
-  bgColor: string;
-  iconColor: string;
-  gradientFrom: string;
-  gradientTo: string;
   image: string;
-  heroImage: string;
   programs: Program[];
 }
 
@@ -74,17 +62,10 @@ export const sections: Section[] = [
     shortTitle: "Pharmaceutical Management",
     acronym: "PPM",
     description:
-      "Ensuring consistent supply, storage, and quality control of essential medicines across 430+ health facilities in the North West Region.",
+      "Ensuring consistent supply, storage, and quality control of essential medicines across 430 community pharmacies in the North West Region.",
     fullDescription:
       "The Pharmaceutical Product Management (PPM) section is the backbone of NWRFHP's healthcare delivery system. We manage the entire pharmaceutical supply chain from procurement to distribution, ensuring that quality medicines reach every corner of the North West Region. Our comprehensive approach includes centralized procurement, secure storage, inventory control, and rigorous quality assurance protocols aligned with WHO standards.",
-    icon: Pill,
-    color: "from-blue-500 to-blue-600",
-    bgColor: "bg-blue-50",
-    iconColor: "text-blue-600",
-    gradientFrom: "blue-500",
-    gradientTo: "blue-600",
-    image: "/images/formulary.jpg",
-    heroImage: "/images/096A0583.jpg",
+    image: "/images/096A0566.jpg",
     programs: [
       {
         id: "essential-medicines",
@@ -92,25 +73,20 @@ export const sections: Section[] = [
         title: "Essential Medicines Supply",
         shortTitle: "Essential Medicines",
         description:
-          "Ensuring consistent supply of quality essential medicines across 430+ community pharmacies serving rural and urban populations.",
+          "Ensuring consistent supply of quality essential medicines across 430 community pharmacies serving rural and urban populations.",
         fullDescription:
-          "The Essential Medicines Supply Program is the cornerstone of NWRFHP's healthcare delivery system. We ensure that quality, affordable essential medicines are available to all communities in the North West Region through a network of 430+ community pharmacies. Our supply chain management system guarantees consistent stock levels, quality assurance, and accessible pricing aligned with WHO standards.",
-        image: "/images/formulary.jpg",
-        heroImage: "/images/096A0583.jpg",
-        icon: Pill,
-        color: "from-blue-500 to-blue-600",
-        bgColor: "bg-blue-50",
-        iconColor: "text-blue-600",
+          "The Essential Medicines Supply Program is the cornerstone of NWRFHP's healthcare delivery system. We ensure that quality, affordable essential medicines are available to all communities in the North West Region through a network of 430 community pharmacies. Our supply chain management system guarantees consistent stock levels, quality assurance, and accessible pricing aligned with WHO standards.",
+        image: "/images/offload.jpg",
         features: [
           "95% medicine availability rate",
-          "430+ community pharmacies",
+          "430 community pharmacies",
           "WHO quality standards",
           "Affordable pricing for all",
           "Regular quality inspections",
           "Supply chain optimization",
         ],
         stats: [
-          { value: "430+", label: "Health Facilities" },
+          { value: "430", label: "Community Pharmacies" },
           { value: "95%", label: "Availability Rate" },
           { value: "21", label: "Health Districts" },
           { value: "2.2M", label: "Population Served" },
@@ -148,12 +124,7 @@ export const sections: Section[] = [
           "Free supply, storage, inventory control, and supervision of pharmacies for HIV, TB, and Neglected Tropical Diseases medications.",
         fullDescription:
           "Our Priority Disease Management program ensures the complete pharmaceutical support for treating HIV/AIDS, Tuberculosis, and Neglected Tropical Diseases (NTDs). We provide free supply of medications, secure storage facilities, comprehensive inventory control systems, and regular supervision of pharmacies handling these critical medicines. This program is vital to achieving disease elimination goals in the region.",
-        image: "/images/096A0583.jpg",
-        heroImage: "/images/096A0599.jpg",
-        icon: Syringe,
-        color: "from-purple-500 to-purple-600",
-        bgColor: "bg-purple-50",
-        iconColor: "text-purple-600",
+        image: "/images/hiv-medicines.jpg",
         features: [
           "Free medication supply",
           "Secure storage facilities",
@@ -201,12 +172,7 @@ export const sections: Section[] = [
           "Rigorous quality assurance protocols ensuring all medicines meet international standards before reaching patients.",
         fullDescription:
           "The Quality Control program ensures that every medicine distributed through NWRFHP meets stringent international quality standards. Our team conducts regular quality assessments, laboratory testing, and facility inspections to protect patients from substandard or counterfeit medications. This program is essential in maintaining trust in the healthcare system and ensuring patient safety.",
-        image: "/images/head-office.jpg",
-        heroImage: "/images/096A0583.jpg",
-        icon: FileCheck,
-        color: "from-indigo-500 to-indigo-600",
-        bgColor: "bg-indigo-50",
-        iconColor: "text-indigo-600",
+        image: "/images/096A0583.jpg",
         features: [
           "Laboratory testing protocols",
           "Facility inspection programs",
@@ -257,14 +223,7 @@ export const sections: Section[] = [
       "Building healthcare capacity through training programs, decentralized healthcare structures, and community awareness initiatives.",
     fullDescription:
       "The Health Promotion and Partnership Support (HPPS) section focuses on strengthening the healthcare ecosystem through comprehensive training programs, decentralized service delivery structures, and community-level health awareness campaigns. We believe that sustainable healthcare requires empowered communities and well-trained health workers working together in effective partnerships.",
-    icon: Heart,
-    color: "from-rose-500 to-rose-600",
-    bgColor: "bg-rose-50",
-    iconColor: "text-rose-600",
-    gradientFrom: "rose-500",
-    gradientTo: "rose-600",
-    image: "/images/delivery.jpg",
-    heroImage: "/images/096A0599.jpg",
+    image: "/images/front2.jpg",
     programs: [
       {
         id: "training-refresher-courses",
@@ -275,12 +234,7 @@ export const sections: Section[] = [
           "Comprehensive training and refresher courses for Pharmacy Assistants (PA), Pharmacy Technicians (PT), and healthcare workers.",
         fullDescription:
           "Our Training and Refresher Courses program ensures that all healthcare workers in the region maintain up-to-date knowledge and skills. We provide initial training for new Pharmacy Assistants and Technicians, as well as regular refresher courses to keep existing staff current with best practices, new medications, and evolving healthcare protocols. This continuous education approach is fundamental to maintaining service quality.",
-        image: "/images/delivery.jpg",
-        heroImage: "/images/096A0599.jpg",
-        icon: GraduationCap,
-        color: "from-amber-500 to-amber-600",
-        bgColor: "bg-amber-50",
-        iconColor: "text-amber-600",
+        image: "/images/management1.jpg",
         features: [
           "PA and PT certification programs",
           "Annual refresher courses",
@@ -328,12 +282,7 @@ export const sections: Section[] = [
           "Establishing dialogue structures and community health committees to bring healthcare decision-making closer to the people.",
         fullDescription:
           "The Decentralisation of Healthcare program establishes effective dialogue structures that connect communities with healthcare services. Through community health committees, district health management teams, and participatory planning processes, we ensure that healthcare services respond to local needs and priorities. This bottom-up approach empowers communities to take ownership of their health outcomes.",
-        image: "/images/head-office.jpg",
-        heroImage: "/images/delivery.jpg",
-        icon: Building2,
-        color: "from-teal-500 to-teal-600",
-        bgColor: "bg-teal-50",
-        iconColor: "text-teal-600",
+        image: "/images/ndehuhc.jpg",
         features: [
           "Community health committees",
           "District dialogue structures",
@@ -381,12 +330,7 @@ export const sections: Section[] = [
           "Community health education and distribution of health materials to promote healthy behaviors and disease prevention.",
         fullDescription:
           "The Awareness and Behavior Change program focuses on transforming health outcomes through education and communication. We develop and distribute health education materials, conduct community awareness campaigns, and promote healthy behaviors that prevent disease and improve wellbeing. From hygiene practices to family planning, our programs address the full spectrum of health promotion needs.",
-        image: "/images/voucher.jpg",
-        heroImage: "/images/delivery.jpg",
-        icon: Megaphone,
-        color: "from-orange-500 to-orange-600",
-        bgColor: "bg-orange-50",
-        iconColor: "text-orange-600",
+        image: "/images/UHC3.jpg",
         features: [
           "Health education materials",
           "Community awareness campaigns",
@@ -437,14 +381,7 @@ export const sections: Section[] = [
       "Comprehensive health insurance and subsidized healthcare programs ensuring no one is left behind in accessing quality health services.",
     fullDescription:
       "Universal Health Coverage Phase 1 (UHC1) is our flagship initiative to ensure that every resident of the North West Region has access to quality healthcare without facing financial hardship. Through innovative health insurance schemes, targeted subsidies, and free care programs, we are building a healthcare system where financial barriers no longer prevent anyone from receiving the care they need.",
-    icon: Shield,
-    color: "from-emerald-500 to-emerald-600",
-    bgColor: "bg-emerald-50",
-    iconColor: "text-emerald-600",
-    gradientFrom: "emerald-500",
-    gradientTo: "emerald-600",
-    image: "/images/UHC1.jpg",
-    heroImage: "/images/UHC4.jpg",
+    image: "/images/UHC4.jpg",
     programs: [
       {
         id: "health-insurance-schemes",
@@ -455,12 +392,7 @@ export const sections: Section[] = [
           "Free healthcare coverage for children under 5 years at all health facilities across the North West Region.",
         fullDescription:
           "Our Health Insurance Schemes program provides comprehensive healthcare coverage for vulnerable populations, starting with free care for all children under 5 years. This groundbreaking initiative ensures that the youngest and most vulnerable members of our communities receive complete healthcare coverage at any health facility in the region, eliminating financial barriers that previously prevented families from seeking care.",
-        image: "/images/UHC1.jpg",
-        heroImage: "/images/UHC3.jpg",
-        icon: Shield,
-        color: "from-emerald-500 to-emerald-600",
-        bgColor: "bg-emerald-50",
-        iconColor: "text-emerald-600",
+        image: "/images/front4.jpg",
         features: [
           "Free care for children under 5",
           "All facilities in the region",
@@ -509,11 +441,6 @@ export const sections: Section[] = [
         fullDescription:
           "The Hemodialysis Services program addresses the critical need for kidney disease treatment in the North West Region. Located at the Regional Hospital Bamenda, patients can access dialysis services for just FCFA 15,000 annually, compared to the normal cost of FCFA 520,000. This 97% cost reduction ensures that kidney patients can access life-saving treatment that would otherwise be unaffordable.",
         image: "/images/head-office.jpg",
-        heroImage: "/images/096A0583.jpg",
-        icon: Droplets,
-        color: "from-cyan-500 to-cyan-600",
-        bgColor: "bg-cyan-50",
-        iconColor: "text-cyan-600",
         features: [
           "FCFA 15,000 annual cost",
           "97% cost reduction",
@@ -560,12 +487,7 @@ export const sections: Section[] = [
           "Comprehensive care for mothers including the Health Voucher program for affordable antenatal care and safe delivery services.",
         fullDescription:
           "Our Maternal and Child Health program focuses on reducing maternal and child mortality through comprehensive care packages. The Health Voucher system provides pregnant women with affordable access to quality antenatal care, safe delivery, and postnatal services at just FCFA 6,000. This program ensures that every mother has access to skilled care during pregnancy and childbirth.",
-        image: "/images/voucher.jpg",
-        heroImage: "/images/delivery.jpg",
-        icon: Baby,
-        color: "from-pink-500 to-pink-600",
-        bgColor: "bg-pink-50",
-        iconColor: "text-pink-600",
+        image: "/images/delivery.jpg",
         features: [
           "FCFA 6,000 Health Voucher",
           "4 antenatal visits covered",
@@ -613,12 +535,7 @@ export const sections: Section[] = [
           "Completely free medication and consultation services for HIV/AIDS and Tuberculosis patients across all health facilities.",
         fullDescription:
           "Our Free HIV and TB Services program ensures that all patients living with HIV/AIDS or Tuberculosis receive comprehensive care at no cost. This includes free testing, counseling, medications (ARVs for HIV, full TB treatment regimens), regular consultations, and support services. By removing financial barriers, we ensure that patients can access and continue their treatment without interruption.",
-        image: "/images/096A0583.jpg",
-        heroImage: "/images/096A0599.jpg",
-        icon: Stethoscope,
-        color: "from-violet-500 to-violet-600",
-        bgColor: "bg-violet-50",
-        iconColor: "text-violet-600",
+        image: "/images/096A0599.jpg",
         features: [
           "Free HIV testing and counseling",
           "Free ARV medications",

@@ -57,7 +57,6 @@ export const siteConfig = {
 
   // Key Statistics
   stats: {
-    healthFacilities: 430,
     communityPharmacies: 430,
     communitiesServed: 500,
     populationServed: 2.2, // In millions (2.2M)
