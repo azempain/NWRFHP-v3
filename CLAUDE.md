@@ -105,16 +105,7 @@ Returns a `ref` to attach to an element and an `isInView` boolean that triggers 
 - `animate-hero-badge`, `animate-hero-image` - Hero-specific animations
 - `stagger-children` + `is-visible` - Staggered child animations
 
-**Animation Components (src/components/ui/animations.tsx):**
-- `FadeIn`, `FadeInUp`, `FadeInDown`, `FadeInLeft`, `FadeInRight`
-- `ScaleIn`, `StaggerContainer`, `StaggerItem`
-- `PageTransition`, `Counter`, `HoverScale`, `Parallax`
-
-**Additional Components (src/components/animations/):**
-- `Counter` - Animated number counting
-- `FadeIn` - Simple fade-in wrapper
-- `SlideInUp` - Slide-up animation wrapper
-- `StaggerContainer` - Container for staggered children
+**Counter (src/components/animations/counter.tsx):** animated number counting
 
 **Settings:**
 - Transitions trigger once by default (IntersectionObserver `once: true`)
@@ -130,50 +121,33 @@ src/
 │   ├── health/            # UHC page (modernized)
 │   ├── programs/          # Programs list & [slug] pages
 │   ├── sections/          # Sections list & [slug] pages
-│   ├── team/              # Team list & [slug] pages
 │   ├── about/             # About page
+│   ├── articles/          # Articles list & [slug] pages
 │   ├── contact/           # Contact page
-│   ├── gallery/           # Gallery page
+│   ├── gallery/           # Staff Gallery: staff directory, then activities and events
 │   └── socials/           # Social media page
 ├── components/
-│   ├── animations/        # CSS animation wrapper components
-│   │   ├── counter.tsx
-│   │   ├── fade-in.tsx
-│   │   ├── slide-in-up.tsx
-│   │   └── stagger-container.tsx
+│   ├── animations/        # Counter
+│   ├── gallery/           # Staff Gallery components
 │   ├── sections/          # Homepage sections
-│   │   ├── hero.tsx
-│   │   ├── about-preview.tsx
-│   │   ├── services.tsx
-│   │   ├── impact.tsx
-│   │   ├── stats.tsx
-│   │   ├── programs.tsx
-│   │   ├── mission.tsx
-│   │   ├── testimonials.tsx
-│   │   ├── partners.tsx
-│   │   ├── news.tsx
-│   │   ├── faq.tsx
-│   │   └── cta.tsx
-│   ├── shared/            # Reusable components
-│   │   ├── page-hero.tsx
-│   │   ├── section-wrapper.tsx
-│   │   ├── animated-card.tsx
-│   │   ├── program-card.tsx
-│   │   ├── stat-card.tsx
-│   │   ├── logo.tsx
-│   │   └── scroll-to-top.tsx
+│   ├── shared/            # page-hero, logo, scroll-to-top
+│   ├── social/            # Social activities page
 │   ├── layout/            # Header & Footer
-│   └── ui/                # shadcn UI components + animations.tsx
+│   └── ui/                # shadcn UI components in use
 ├── hooks/
-│   ├── use-in-view.ts     # IntersectionObserver hook for scroll animations
-│   ├── use-mobile.ts      # Mobile detection hook
-│   └── use-reveal.ts      # Reveal animation hook
+│   └── use-in-view.ts     # IntersectionObserver hook for scroll animations
 ├── config/
 │   └── site.ts            # Centralized site configuration
 ├── data/
-│   ├── team.json          # Team members data
-│   ├── programs.ts        # Programs data with types
-│   └── sections.ts        # Sections data with programs
+│   ├── staff.ts           # Staff list and groups, one entry per person
+│   ├── social-committee.ts # Committee, built from staff.ts
+│   ├── gallery.ts         # Events, highlights and categories
+│   ├── sections.ts        # Sections data with programs
+│   ├── uhc-packages.ts    # UHC service packages
+│   ├── milestones.ts      # About page timeline
+│   ├── faqs.ts
+│   ├── articles.ts        # Articles and their content blocks
+│   └── testimonials.ts
 ├── lib/
 │   └── utils.ts           # Utility functions
 └── app/globals.css        # Global styles, CSS animations & Tailwind theme
@@ -192,25 +166,27 @@ src/
 - Slug-based routing for sections and individual programs
 - Icons, colors, stats, features, objectives, beneficiaries, activities
 
-**Team Data (src/data/team.json):**
-- 40+ team members
-- Slug-based routing for profiles
-- Photos, roles, department info
+**Staff Data (src/data/staff.ts):**
+- One entry per person, with name, role, photo and group
+- Used by `/gallery` and the social committee on `/socials`
+- `src/data/__tests__/staff.test.ts` fails on duplicate people or missing photos
+- `/team` URLs redirect to `/gallery`
 
 ## Development Commands
 
 ```bash
-npm run dev      # Development server (localhost:3000)
-npm run build    # Production build
-npm run start    # Production server
-npm run lint     # ESLint
+pnpm dev         # Development server (localhost:3000)
+pnpm build       # Production build
+pnpm start       # Production server
+pnpm lint        # ESLint
+pnpm test:ci     # Jest
 ```
 
 ## Key Files to Know
 
 - `/src/app/globals.css` - Theme colors, CSS animations, utility classes
 - `/src/hooks/use-in-view.ts` - IntersectionObserver hook for scroll animations
-- `/src/components/ui/animations.tsx` - Reusable CSS animation wrapper components
+- `/src/data/staff.ts` - Staff list
 - `/src/config/site.ts` - Site-wide configuration
 - `/src/components/shared/page-hero.tsx` - Reusable hero component
 - `/src/data/sections.ts` - Sections & programs data and types
@@ -262,16 +238,6 @@ function MySection() {
     </div>
   );
 }
-```
-
-**Using animation wrapper components:**
-```tsx
-import { FadeInUp, StaggerContainer } from "@/components/ui/animations";
-
-<StaggerContainer>
-  <FadeInUp delay={0.1}>Content 1</FadeInUp>
-  <FadeInUp delay={0.2}>Content 2</FadeInUp>
-</StaggerContainer>
 ```
 
 ## Deployment

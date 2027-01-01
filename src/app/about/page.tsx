@@ -7,14 +7,8 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight, Target, Eye, Heart, Users, Building, Award, CheckCircle } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { milestones } from "@/data/milestones";
 import { useInView } from "@/hooks/use-in-view";
-
-const milestones = [
-  { year: "1987", title: "Foundation", description: "Established as North West Pro Pharmacy to ensure constant supply of quality essential medicines." },
-  { year: "1991", title: "Transformation", description: "Transformed into North West Provincial Special Fund for Health under Law No.90/62." },
-  { year: "2012", title: "Public Interest Group", description: "Became a Public Interest Group under Law No.2010/023 on June 11, 2012." },
-  { year: "2013", title: "Management Setup", description: "Constitutive General Assembly held to establish Management Committee and adopt internal regulations." },
-];
 
 const stats = [
   { value: siteConfig.stats.healthFacilities, label: "Community Pharmacies", icon: Building },

@@ -2,107 +2,13 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import {
-  Shield,
-  Heart,
-  Baby,
-  Droplets,
-  Stethoscope,
-  CheckCircle,
-  ArrowRight,
-  Phone,
-  Users,
-  Building,
-  Sparkles,
-} from "lucide-react";
+import { Shield, Heart, CheckCircle, ArrowRight, Phone, Users, Building, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { PageHero } from "@/components/shared/page-hero";
 import { siteConfig } from "@/config/site";
+import { uhcPackages } from "@/data/uhc-packages";
 import { useInView } from "@/hooks/use-in-view";
-
-const uhcPackages = [
-  {
-    id: 1,
-    icon: Baby,
-    title: "Children 0-5 Years",
-    subtitle: "Free Consultations",
-    description: "All children aged 0-5 years receive free medical consultations and treatment for malaria at enrolled government health facilities.",
-    color: "from-pink-500 to-pink-600",
-    bgColor: "bg-pink-50",
-    iconColor: "text-pink-600",
-    features: [
-      "Free consultation by doctors",
-      "Malaria treatment included",
-      "No registration required",
-      "Available at all enrolled facilities",
-    ],
-  },
-  {
-    id: 2,
-    icon: Heart,
-    title: "Health Voucher",
-    subtitle: "FCFA 6,000 Only",
-    description: "Pregnant women pay just FCFA 6,000 for complete maternal care from conception to 42 days after delivery, including C-sections.",
-    color: "from-rose-500 to-rose-600",
-    bgColor: "bg-rose-50",
-    iconColor: "text-rose-600",
-    features: [
-      "4 antenatal visits covered",
-      "Safe delivery (including C-section)",
-      "42 days postnatal care",
-      "Emergency transport included",
-    ],
-  },
-  {
-    id: 3,
-    icon: Stethoscope,
-    title: "HIV/AIDS & TB",
-    subtitle: "Free Treatment",
-    description: "Persons living with HIV/AIDS, Tuberculosis, and Onchocerciasis receive completely free treatment including consultations and medications.",
-    color: "from-purple-500 to-purple-600",
-    bgColor: "bg-purple-50",
-    iconColor: "text-purple-600",
-    features: [
-      "Free ARV medications",
-      "Free TB treatment",
-      "Regular consultations",
-      "Laboratory tests included",
-    ],
-  },
-  {
-    id: 4,
-    icon: Droplets,
-    title: "Hemodialysis",
-    subtitle: "FCFA 15,000/Year",
-    description: "Kidney patients access unlimited dialysis sessions for just FCFA 15,000 annually instead of FCFA 520,000 - a 97% cost reduction.",
-    color: "from-cyan-500 to-cyan-600",
-    bgColor: "bg-cyan-50",
-    iconColor: "text-cyan-600",
-    features: [
-      "Unlimited sessions for one year",
-      "97% cost reduction",
-      "Professional medical care",
-      "Modern equipment",
-    ],
-  },
-  {
-    id: 5,
-    icon: Users,
-    title: "User Fee Removal",
-    subtitle: "General Population",
-    description: "The general public can access preventive and promotional health services free of charge at all enrolled government facilities.",
-    color: "from-emerald-500 to-emerald-600",
-    bgColor: "bg-emerald-50",
-    iconColor: "text-emerald-600",
-    features: [
-      "Free health education",
-      "Preventive services",
-      "Community outreach",
-      "Promotional activities",
-    ],
-  },
-];
 
 const stats = [
   { value: "5", label: "Service Packages", icon: Shield },
@@ -216,9 +122,9 @@ export default function HealthPage() {
 
               <div className={`flex flex-wrap gap-4 transition-animate delay-400 ${introContentInView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
                 <Button size="lg" asChild>
-                  <Link href="/gallery">
+                  <Link href="/gallery#staff">
                     <Users className="mr-2 h-5 w-5" />
-                    Meet Our Team
+                    Meet Our Staff
                   </Link>
                 </Button>
                 <Button size="lg" variant="outline" asChild>

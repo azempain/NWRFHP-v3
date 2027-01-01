@@ -7,6 +7,8 @@ export function ScrollToTop() {
   const pathname = usePathname();
 
   useEffect(() => {
+    if (window.location.hash) return;
+
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [pathname]);
 

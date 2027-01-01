@@ -3,7 +3,6 @@ import { Footer } from '@/components/layout/footer'
 import { ScrollToTop } from '@/components/shared/scroll-to-top'
 import './globals.css'
 import { Metadata } from 'next'
-import { Toaster } from '@/components/ui/sonner'
 
 export const metadata: Metadata = {
   title: 'NWRFHP - Quality Healthcare for North West Region',
@@ -23,7 +22,6 @@ export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
         <Header />
         <main className="min-h-screen pt-25">{children}</main>
         <Footer />
-        <Toaster />
       </body>
     </html>
   )
